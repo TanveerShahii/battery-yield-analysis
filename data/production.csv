@@ -1,0 +1,1621 @@
+date,shift,shift_name,station,operator_team,units_produced,good_units,defective_units,yield_pct,cycle_time_sec,downtime_min
+2026-09-01,A,Day,Electrode Coating,Team Alpha,2253,2211,42,98.14,1.71,59.6
+2026-09-01,B,Swing,Electrode Coating,Team Bravo,2049,1990,59,97.12,1.88,27.2
+2026-09-01,C,Night,Electrode Coating,Team Charlie,2354,2279,75,96.81,1.8,31.2
+2026-09-01,A,Day,Calendering,Team Alpha,2169,2124,45,97.93,1.63,7.8
+2026-09-01,B,Swing,Calendering,Team Bravo,1958,1930,28,98.57,1.53,5.9
+2026-09-01,C,Night,Calendering,Team Charlie,2119,2068,51,97.59,1.62,6.4
+2026-09-01,A,Day,Slitting,Team Alpha,1948,1925,23,98.82,1.37,7.2
+2026-09-01,B,Swing,Slitting,Team Bravo,1946,1910,36,98.15,1.41,29.6
+2026-09-01,C,Night,Slitting,Team Charlie,1795,1764,31,98.27,1.32,0.9
+2026-09-01,A,Day,Cell Assembly,Team Alpha,1755,1723,32,98.18,4.3,5.0
+2026-09-01,B,Swing,Cell Assembly,Team Bravo,1869,1827,42,97.75,4.29,45.2
+2026-09-01,C,Night,Cell Assembly,Team Charlie,1656,1611,45,97.28,4.28,107.9
+2026-09-01,A,Day,Formation,Team Alpha,1759,1740,19,98.92,6.07,12.4
+2026-09-01,B,Swing,Formation,Team Bravo,1917,1906,11,99.43,5.93,3.7
+2026-09-01,C,Night,Formation,Team Charlie,1899,1879,20,98.95,5.64,24.2
+2026-09-01,A,Day,Pack,Team Alpha,1411,1401,10,99.29,3.32,21.0
+2026-09-01,B,Swing,Pack,Team Bravo,1327,1318,9,99.32,3.55,11.3
+2026-09-01,C,Night,Pack,Team Charlie,1579,1568,11,99.3,3.32,2.5
+2026-09-02,A,Day,Electrode Coating,Team Bravo,2372,2323,49,97.93,1.76,24.6
+2026-09-02,B,Swing,Electrode Coating,Team Charlie,2363,2285,78,96.7,1.83,53.3
+2026-09-02,C,Night,Electrode Coating,Team Delta,2477,2414,63,97.46,1.81,29.7
+2026-09-02,A,Day,Calendering,Team Bravo,2358,2320,38,98.39,1.61,48.8
+2026-09-02,B,Swing,Calendering,Team Charlie,1914,1880,34,98.22,1.53,8.9
+2026-09-02,C,Night,Calendering,Team Delta,2208,2163,45,97.96,1.44,13.7
+2026-09-02,A,Day,Slitting,Team Bravo,2004,1975,29,98.55,1.37,11.7
+2026-09-02,B,Swing,Slitting,Team Charlie,1826,1796,30,98.36,1.41,12.8
+2026-09-02,C,Night,Slitting,Team Delta,1905,1863,42,97.8,1.42,0.7
+2026-09-02,A,Day,Cell Assembly,Team Bravo,1786,1750,36,97.98,3.83,93.4
+2026-09-02,B,Swing,Cell Assembly,Team Charlie,1746,1713,33,98.11,4.27,16.5
+2026-09-02,C,Night,Cell Assembly,Team Delta,1602,1568,34,97.88,4.15,4.1
+2026-09-02,A,Day,Formation,Team Bravo,1707,1695,12,99.3,6.0,16.4
+2026-09-02,B,Swing,Formation,Team Charlie,1752,1740,12,99.32,5.77,10.8
+2026-09-02,C,Night,Formation,Team Delta,1462,1444,18,98.77,6.28,32.7
+2026-09-02,A,Day,Pack,Team Bravo,1586,1575,11,99.31,3.46,2.5
+2026-09-02,B,Swing,Pack,Team Charlie,1552,1542,10,99.36,3.19,6.3
+2026-09-02,C,Night,Pack,Team Delta,1465,1454,11,99.25,3.44,17.5
+2026-09-03,A,Day,Electrode Coating,Team Charlie,2277,2226,51,97.76,1.87,29.8
+2026-09-03,B,Swing,Electrode Coating,Team Delta,2212,2168,44,98.01,1.91,2.4
+2026-09-03,C,Night,Electrode Coating,Team Alpha,2465,2401,64,97.4,1.86,16.7
+2026-09-03,A,Day,Calendering,Team Charlie,2294,2249,45,98.04,1.65,24.9
+2026-09-03,B,Swing,Calendering,Team Delta,2236,2189,47,97.9,1.69,19.0
+2026-09-03,C,Night,Calendering,Team Alpha,2267,2210,57,97.49,1.52,11.8
+2026-09-03,A,Day,Slitting,Team Charlie,2134,2104,30,98.59,1.44,19.5
+2026-09-03,B,Swing,Slitting,Team Delta,1743,1718,25,98.57,1.31,50.7
+2026-09-03,C,Night,Slitting,Team Alpha,1630,1608,22,98.65,1.4,7.7
+2026-09-03,A,Day,Cell Assembly,Team Charlie,1909,1873,36,98.11,4.25,2.1
+2026-09-03,B,Swing,Cell Assembly,Team Delta,1761,1714,47,97.33,4.18,5.9
+2026-09-03,C,Night,Cell Assembly,Team Alpha,1758,1717,41,97.67,4.24,78.8
+2026-09-03,A,Day,Formation,Team Charlie,1712,1700,12,99.3,5.75,7.5
+2026-09-03,B,Swing,Formation,Team Delta,1512,1493,19,98.74,6.12,41.4
+2026-09-03,C,Night,Formation,Team Alpha,1627,1609,18,98.89,5.68,53.3
+2026-09-03,A,Day,Pack,Team Charlie,1556,1540,16,98.97,3.24,4.7
+2026-09-03,B,Swing,Pack,Team Delta,1849,1837,12,99.35,3.86,0.4
+2026-09-03,C,Night,Pack,Team Alpha,1640,1629,11,99.33,3.35,8.3
+2026-09-04,A,Day,Electrode Coating,Team Delta,2394,2340,54,97.74,1.71,1.5
+2026-09-04,B,Swing,Electrode Coating,Team Alpha,2657,2577,80,96.99,1.82,57.2
+2026-09-04,C,Night,Electrode Coating,Team Bravo,2317,2249,68,97.07,1.9,2.4
+2026-09-04,A,Day,Calendering,Team Delta,1848,1813,35,98.11,1.71,8.3
+2026-09-04,B,Swing,Calendering,Team Alpha,2005,1964,41,97.96,1.64,22.9
+2026-09-04,C,Night,Calendering,Team Bravo,1984,1942,42,97.88,1.67,11.9
+2026-09-04,A,Day,Slitting,Team Delta,2041,2008,33,98.38,1.51,4.1
+2026-09-04,B,Swing,Slitting,Team Alpha,1874,1843,31,98.35,1.28,60.4
+2026-09-04,C,Night,Slitting,Team Bravo,1838,1797,41,97.77,1.45,10.6
+2026-09-04,A,Day,Cell Assembly,Team Delta,1726,1688,38,97.8,4.01,29.5
+2026-09-04,B,Swing,Cell Assembly,Team Alpha,1705,1670,35,97.95,4.32,10.2
+2026-09-04,C,Night,Cell Assembly,Team Bravo,1992,1949,43,97.84,4.46,24.7
+2026-09-04,A,Day,Formation,Team Delta,1919,1899,20,98.96,5.63,23.8
+2026-09-04,B,Swing,Formation,Team Alpha,1642,1618,24,98.54,5.84,82.8
+2026-09-04,C,Night,Formation,Team Bravo,1614,1604,10,99.38,5.81,82.4
+2026-09-04,A,Day,Pack,Team Delta,1630,1617,13,99.2,3.25,23.6
+2026-09-04,B,Swing,Pack,Team Alpha,1785,1770,15,99.16,3.42,0.2
+2026-09-04,C,Night,Pack,Team Bravo,1774,1756,18,98.99,3.32,21.0
+2026-09-05,A,Day,Electrode Coating,Team Alpha,1827,1784,43,97.65,1.78,26.6
+2026-09-05,B,Swing,Electrode Coating,Team Bravo,1819,1772,47,97.42,1.79,40.6
+2026-09-05,C,Night,Electrode Coating,Team Charlie,1843,1799,44,97.61,1.95,8.9
+2026-09-05,A,Day,Calendering,Team Alpha,1543,1507,36,97.67,1.6,28.6
+2026-09-05,B,Swing,Calendering,Team Bravo,1710,1671,39,97.72,1.39,12.1
+2026-09-05,C,Night,Calendering,Team Charlie,1839,1807,32,98.26,1.63,4.3
+2026-09-05,A,Day,Slitting,Team Alpha,1631,1613,18,98.9,1.37,12.9
+2026-09-05,B,Swing,Slitting,Team Bravo,1666,1643,23,98.62,1.47,133.0
+2026-09-05,C,Night,Slitting,Team Charlie,1851,1824,27,98.54,1.38,8.1
+2026-09-05,A,Day,Cell Assembly,Team Alpha,1609,1580,29,98.2,4.2,3.9
+2026-09-05,B,Swing,Cell Assembly,Team Bravo,1487,1454,33,97.78,3.99,20.6
+2026-09-05,C,Night,Cell Assembly,Team Charlie,1623,1581,42,97.41,3.96,73.5
+2026-09-05,A,Day,Formation,Team Alpha,1534,1523,11,99.28,6.24,5.1
+2026-09-05,B,Swing,Formation,Team Bravo,1456,1440,16,98.9,6.28,22.0
+2026-09-05,C,Night,Formation,Team Charlie,1327,1315,12,99.1,6.61,14.7
+2026-09-05,A,Day,Pack,Team Alpha,1429,1420,9,99.37,3.63,3.3
+2026-09-05,B,Swing,Pack,Team Bravo,1542,1530,12,99.22,3.8,6.0
+2026-09-05,C,Night,Pack,Team Charlie,1403,1383,20,98.57,3.51,83.4
+2026-09-06,A,Day,Electrode Coating,Team Bravo,1876,1837,39,97.92,1.78,10.7
+2026-09-06,B,Swing,Electrode Coating,Team Charlie,1851,1807,44,97.62,1.89,1.7
+2026-09-06,C,Night,Electrode Coating,Team Delta,2062,2003,59,97.14,1.9,29.6
+2026-09-06,A,Day,Calendering,Team Bravo,1713,1677,36,97.9,1.55,22.5
+2026-09-06,B,Swing,Calendering,Team Charlie,1619,1594,25,98.46,1.43,37.3
+2026-09-06,C,Night,Calendering,Team Delta,2007,1955,52,97.41,1.51,43.3
+2026-09-06,A,Day,Slitting,Team Bravo,1959,1931,28,98.57,1.4,6.9
+2026-09-06,B,Swing,Slitting,Team Charlie,1603,1582,21,98.69,1.47,62.9
+2026-09-06,C,Night,Slitting,Team Delta,1745,1711,34,98.05,1.43,16.2
+2026-09-06,A,Day,Cell Assembly,Team Bravo,1631,1592,39,97.61,3.92,16.4
+2026-09-06,B,Swing,Cell Assembly,Team Charlie,1298,1266,32,97.53,3.79,32.6
+2026-09-06,C,Night,Cell Assembly,Team Delta,1394,1359,35,97.49,3.95,3.9
+2026-09-06,A,Day,Formation,Team Bravo,1380,1364,16,98.84,5.88,23.2
+2026-09-06,B,Swing,Formation,Team Charlie,1267,1258,9,99.29,6.12,41.3
+2026-09-06,C,Night,Formation,Team Delta,1297,1285,12,99.07,6.02,59.0
+2026-09-06,A,Day,Pack,Team Bravo,1485,1477,8,99.46,3.75,9.7
+2026-09-06,B,Swing,Pack,Team Charlie,1297,1287,10,99.23,3.47,3.7
+2026-09-06,C,Night,Pack,Team Delta,1408,1396,12,99.15,3.7,29.5
+2026-09-07,A,Day,Electrode Coating,Team Charlie,2352,2309,43,98.17,1.82,15.1
+2026-09-07,B,Swing,Electrode Coating,Team Delta,2267,2196,71,96.87,1.47,30.3
+2026-09-07,C,Night,Electrode Coating,Team Alpha,2199,2137,62,97.18,1.84,18.1
+2026-09-07,A,Day,Calendering,Team Charlie,1975,1924,51,97.42,1.67,2.6
+2026-09-07,B,Swing,Calendering,Team Delta,1861,1826,35,98.12,1.64,52.3
+2026-09-07,C,Night,Calendering,Team Alpha,2155,2093,62,97.12,1.58,62.5
+2026-09-07,A,Day,Slitting,Team Charlie,2122,2088,34,98.4,1.41,44.3
+2026-09-07,B,Swing,Slitting,Team Delta,2054,2024,30,98.54,1.45,17.4
+2026-09-07,C,Night,Slitting,Team Alpha,1832,1800,32,98.25,1.33,0.9
+2026-09-07,A,Day,Cell Assembly,Team Charlie,1888,1849,39,97.93,3.76,20.3
+2026-09-07,B,Swing,Cell Assembly,Team Delta,1727,1680,47,97.28,4.3,12.9
+2026-09-07,C,Night,Cell Assembly,Team Alpha,1814,1761,53,97.08,4.04,11.6
+2026-09-07,A,Day,Formation,Team Charlie,1714,1697,17,99.01,6.73,21.7
+2026-09-07,B,Swing,Formation,Team Delta,1679,1667,12,99.29,6.44,92.5
+2026-09-07,C,Night,Formation,Team Alpha,1896,1878,18,99.05,5.98,31.7
+2026-09-07,A,Day,Pack,Team Charlie,1768,1761,7,99.6,3.99,10.1
+2026-09-07,B,Swing,Pack,Team Delta,1614,1605,9,99.44,3.43,2.5
+2026-09-07,C,Night,Pack,Team Alpha,1701,1685,16,99.06,3.53,28.3
+2026-09-08,A,Day,Electrode Coating,Team Delta,2308,2245,63,97.27,1.85,5.7
+2026-09-08,B,Swing,Electrode Coating,Team Alpha,1997,1948,49,97.55,1.78,0.4
+2026-09-08,C,Night,Electrode Coating,Team Bravo,2200,2139,61,97.23,1.73,43.7
+2026-09-08,A,Day,Calendering,Team Delta,1984,1948,36,98.19,1.71,31.0
+2026-09-08,B,Swing,Calendering,Team Alpha,1710,1674,36,97.89,1.44,5.5
+2026-09-08,C,Night,Calendering,Team Bravo,2130,2093,37,98.26,1.68,1.6
+2026-09-08,A,Day,Slitting,Team Delta,1773,1743,30,98.31,1.32,51.2
+2026-09-08,B,Swing,Slitting,Team Alpha,2288,2256,32,98.6,1.37,3.4
+2026-09-08,C,Night,Slitting,Team Bravo,1878,1844,34,98.19,1.41,9.9
+2026-09-08,A,Day,Cell Assembly,Team Delta,1601,1556,45,97.19,4.13,45.4
+2026-09-08,B,Swing,Cell Assembly,Team Alpha,2078,2029,49,97.64,4.61,10.8
+2026-09-08,C,Night,Cell Assembly,Team Bravo,1785,1744,41,97.7,4.06,45.2
+2026-09-08,A,Day,Formation,Team Delta,1674,1663,11,99.34,5.79,2.8
+2026-09-08,B,Swing,Formation,Team Alpha,1693,1683,10,99.41,6.39,51.9
+2026-09-08,C,Night,Formation,Team Bravo,1776,1758,18,98.99,6.17,22.5
+2026-09-08,A,Day,Pack,Team Delta,1641,1632,9,99.45,3.36,2.0
+2026-09-08,B,Swing,Pack,Team Alpha,1815,1796,19,98.95,3.41,3.5
+2026-09-08,C,Night,Pack,Team Bravo,1723,1709,14,99.19,3.77,15.5
+2026-09-09,A,Day,Electrode Coating,Team Alpha,2506,2450,56,97.77,1.76,32.8
+2026-09-09,B,Swing,Electrode Coating,Team Bravo,2316,2244,72,96.89,1.86,31.9
+2026-09-09,C,Night,Electrode Coating,Team Charlie,2485,2407,78,96.86,1.83,0.9
+2026-09-09,A,Day,Calendering,Team Alpha,2096,2061,35,98.33,1.76,34.8
+2026-09-09,B,Swing,Calendering,Team Bravo,1835,1804,31,98.31,1.55,22.1
+2026-09-09,C,Night,Calendering,Team Charlie,1932,1895,37,98.08,1.7,51.4
+2026-09-09,A,Day,Slitting,Team Alpha,2293,2255,38,98.34,1.39,5.0
+2026-09-09,B,Swing,Slitting,Team Bravo,2036,2003,33,98.38,1.47,3.9
+2026-09-09,C,Night,Slitting,Team Charlie,2043,2015,28,98.63,1.43,35.7
+2026-09-09,A,Day,Cell Assembly,Team Alpha,1847,1817,30,98.38,4.05,13.0
+2026-09-09,B,Swing,Cell Assembly,Team Bravo,2075,2033,42,97.98,4.3,13.7
+2026-09-09,C,Night,Cell Assembly,Team Charlie,1924,1885,39,97.97,4.12,10.7
+2026-09-09,A,Day,Formation,Team Alpha,1755,1739,16,99.09,5.52,17.1
+2026-09-09,B,Swing,Formation,Team Bravo,1866,1850,16,99.14,5.14,29.1
+2026-09-09,C,Night,Formation,Team Charlie,1745,1734,11,99.37,5.73,123.0
+2026-09-09,A,Day,Pack,Team Alpha,1677,1668,9,99.46,3.47,40.7
+2026-09-09,B,Swing,Pack,Team Bravo,1525,1513,12,99.21,3.62,13.6
+2026-09-09,C,Night,Pack,Team Charlie,1399,1390,9,99.36,3.72,10.0
+2026-09-10,A,Day,Electrode Coating,Team Bravo,2161,2122,39,98.2,1.78,12.7
+2026-09-10,B,Swing,Electrode Coating,Team Charlie,2036,1994,42,97.94,1.72,57.8
+2026-09-10,C,Night,Electrode Coating,Team Delta,2083,2029,54,97.41,1.83,73.2
+2026-09-10,A,Day,Calendering,Team Bravo,2000,1954,46,97.7,1.57,2.7
+2026-09-10,B,Swing,Calendering,Team Charlie,2399,2347,52,97.83,1.63,17.0
+2026-09-10,C,Night,Calendering,Team Delta,1871,1832,39,97.92,1.49,36.8
+2026-09-10,A,Day,Slitting,Team Bravo,2335,2298,37,98.42,1.3,4.2
+2026-09-10,B,Swing,Slitting,Team Charlie,1870,1844,26,98.61,1.46,12.9
+2026-09-10,C,Night,Slitting,Team Delta,1828,1795,33,98.19,1.38,35.9
+2026-09-10,A,Day,Cell Assembly,Team Bravo,1496,1466,30,97.99,4.19,29.5
+2026-09-10,B,Swing,Cell Assembly,Team Charlie,1830,1779,51,97.21,4.05,31.8
+2026-09-10,C,Night,Cell Assembly,Team Delta,1492,1456,36,97.59,4.33,17.4
+2026-09-10,A,Day,Formation,Team Bravo,1906,1891,15,99.21,5.92,29.3
+2026-09-10,B,Swing,Formation,Team Charlie,1590,1581,9,99.43,6.17,14.6
+2026-09-10,C,Night,Formation,Team Delta,1614,1600,14,99.13,5.78,10.3
+2026-09-10,A,Day,Pack,Team Bravo,1453,1445,8,99.45,3.34,3.9
+2026-09-10,B,Swing,Pack,Team Charlie,1571,1562,9,99.43,3.56,20.7
+2026-09-10,C,Night,Pack,Team Delta,1644,1635,9,99.45,3.71,10.6
+2026-09-11,A,Day,Electrode Coating,Team Charlie,2365,2324,41,98.27,1.71,15.3
+2026-09-11,B,Swing,Electrode Coating,Team Delta,2256,2196,60,97.34,1.82,19.1
+2026-09-11,C,Night,Electrode Coating,Team Alpha,2439,2366,73,97.01,1.85,53.9
+2026-09-11,A,Day,Calendering,Team Charlie,2189,2149,40,98.17,1.83,99.6
+2026-09-11,B,Swing,Calendering,Team Delta,2132,2097,35,98.36,1.69,15.9
+2026-09-11,C,Night,Calendering,Team Alpha,2097,2046,51,97.57,1.62,22.9
+2026-09-11,A,Day,Slitting,Team Charlie,2187,2155,32,98.54,1.39,83.3
+2026-09-11,B,Swing,Slitting,Team Delta,2062,2030,32,98.45,1.28,13.2
+2026-09-11,C,Night,Slitting,Team Alpha,2072,2038,34,98.36,1.38,9.8
+2026-09-11,A,Day,Cell Assembly,Team Charlie,1707,1677,30,98.24,4.33,39.6
+2026-09-11,B,Swing,Cell Assembly,Team Delta,1825,1781,44,97.59,3.94,7.5
+2026-09-11,C,Night,Cell Assembly,Team Alpha,1820,1781,39,97.86,3.71,18.7
+2026-09-11,A,Day,Formation,Team Charlie,1684,1671,13,99.23,5.7,73.4
+2026-09-11,B,Swing,Formation,Team Delta,1509,1499,10,99.34,5.8,59.2
+2026-09-11,C,Night,Formation,Team Alpha,1705,1685,20,98.83,5.97,40.4
+2026-09-11,A,Day,Pack,Team Charlie,1575,1566,9,99.43,3.36,4.2
+2026-09-11,B,Swing,Pack,Team Delta,1500,1492,8,99.47,3.4,6.4
+2026-09-11,C,Night,Pack,Team Alpha,1527,1514,13,99.15,3.69,9.1
+2026-09-12,A,Day,Electrode Coating,Team Delta,1753,1722,31,98.23,1.74,8.9
+2026-09-12,B,Swing,Electrode Coating,Team Alpha,1802,1762,40,97.78,1.81,28.5
+2026-09-12,C,Night,Electrode Coating,Team Bravo,2051,1993,58,97.17,1.9,29.6
+2026-09-12,A,Day,Calendering,Team Delta,1520,1483,37,97.57,1.57,6.9
+2026-09-12,B,Swing,Calendering,Team Alpha,1741,1695,46,97.36,1.57,44.0
+2026-09-12,C,Night,Calendering,Team Bravo,1503,1468,35,97.67,1.62,26.7
+2026-09-12,A,Day,Slitting,Team Delta,1801,1773,28,98.45,1.4,9.0
+2026-09-12,B,Swing,Slitting,Team Alpha,1901,1876,25,98.68,1.34,8.0
+2026-09-12,C,Night,Slitting,Team Bravo,1704,1680,24,98.59,1.32,1.0
+2026-09-12,A,Day,Cell Assembly,Team Delta,1588,1557,31,98.05,4.05,1.0
+2026-09-12,B,Swing,Cell Assembly,Team Alpha,1655,1608,47,97.16,4.26,0.7
+2026-09-12,C,Night,Cell Assembly,Team Bravo,1454,1416,38,97.39,3.95,50.5
+2026-09-12,A,Day,Formation,Team Delta,1609,1593,16,99.01,5.86,0.5
+2026-09-12,B,Swing,Formation,Team Alpha,1507,1495,12,99.2,6.31,55.2
+2026-09-12,C,Night,Formation,Team Bravo,1497,1485,12,99.2,5.87,37.7
+2026-09-12,A,Day,Pack,Team Delta,1233,1220,13,98.95,3.51,34.3
+2026-09-12,B,Swing,Pack,Team Alpha,1042,1034,8,99.23,3.71,71.0
+2026-09-12,C,Night,Pack,Team Bravo,1471,1461,10,99.32,3.16,7.8
+2026-09-13,A,Day,Electrode Coating,Team Alpha,1979,1929,50,97.47,1.65,15.2
+2026-09-13,B,Swing,Electrode Coating,Team Bravo,1768,1723,45,97.45,1.73,38.4
+2026-09-13,C,Night,Electrode Coating,Team Charlie,2169,2126,43,98.02,1.81,1.2
+2026-09-13,A,Day,Calendering,Team Alpha,1744,1709,35,97.99,1.55,35.3
+2026-09-13,B,Swing,Calendering,Team Bravo,1772,1731,41,97.69,1.57,4.6
+2026-09-13,C,Night,Calendering,Team Charlie,1514,1488,26,98.28,1.62,15.4
+2026-09-13,A,Day,Slitting,Team Alpha,1595,1563,32,97.99,1.34,1.4
+2026-09-13,B,Swing,Slitting,Team Bravo,1753,1714,39,97.78,1.42,27.0
+2026-09-13,C,Night,Slitting,Team Charlie,1734,1699,35,97.98,1.3,146.3
+2026-09-13,A,Day,Cell Assembly,Team Alpha,1610,1580,30,98.14,4.2,18.9
+2026-09-13,B,Swing,Cell Assembly,Team Bravo,1433,1406,27,98.12,4.23,14.9
+2026-09-13,C,Night,Cell Assembly,Team Charlie,1690,1643,47,97.22,4.1,32.8
+2026-09-13,A,Day,Formation,Team Alpha,1479,1466,13,99.12,6.28,18.0
+2026-09-13,B,Swing,Formation,Team Bravo,1502,1488,14,99.07,6.03,15.1
+2026-09-13,C,Night,Formation,Team Charlie,1451,1434,17,98.83,6.17,18.7
+2026-09-13,A,Day,Pack,Team Alpha,1389,1379,10,99.28,3.57,11.2
+2026-09-13,B,Swing,Pack,Team Bravo,1322,1318,4,99.7,3.25,5.7
+2026-09-13,C,Night,Pack,Team Charlie,1365,1360,5,99.63,3.12,7.2
+2026-09-14,A,Day,Electrode Coating,Team Bravo,2336,2295,41,98.24,1.79,32.8
+2026-09-14,B,Swing,Electrode Coating,Team Charlie,2353,2290,63,97.32,1.73,6.1
+2026-09-14,C,Night,Electrode Coating,Team Delta,2109,2052,57,97.3,1.93,87.5
+2026-09-14,A,Day,Calendering,Team Bravo,2182,2138,44,97.98,1.58,56.2
+2026-09-14,B,Swing,Calendering,Team Charlie,2132,2105,27,98.73,1.78,25.0
+2026-09-14,C,Night,Calendering,Team Delta,1965,1935,30,98.47,1.57,2.9
+2026-09-14,A,Day,Slitting,Team Bravo,2063,2029,34,98.35,1.35,4.6
+2026-09-14,B,Swing,Slitting,Team Charlie,2053,2019,34,98.34,1.34,2.5
+2026-09-14,C,Night,Slitting,Team Delta,2101,2056,45,97.86,1.44,5.0
+2026-09-14,A,Day,Cell Assembly,Team Bravo,1756,1715,41,97.67,3.94,36.6
+2026-09-14,B,Swing,Cell Assembly,Team Charlie,1833,1789,44,97.6,3.81,80.2
+2026-09-14,C,Night,Cell Assembly,Team Delta,1656,1616,40,97.58,4.21,26.7
+2026-09-14,A,Day,Formation,Team Bravo,1675,1660,15,99.1,6.03,2.9
+2026-09-14,B,Swing,Formation,Team Charlie,1640,1630,10,99.39,6.24,52.5
+2026-09-14,C,Night,Formation,Team Delta,1686,1668,18,98.93,5.81,62.0
+2026-09-14,A,Day,Pack,Team Bravo,1629,1616,13,99.2,3.53,3.2
+2026-09-14,B,Swing,Pack,Team Charlie,1802,1786,16,99.11,3.34,1.0
+2026-09-14,C,Night,Pack,Team Delta,1496,1490,6,99.6,3.26,15.3
+2026-09-15,A,Day,Electrode Coating,Team Charlie,2405,2360,45,98.13,1.71,14.9
+2026-09-15,B,Swing,Electrode Coating,Team Delta,2390,2332,58,97.57,1.85,40.3
+2026-09-15,C,Night,Electrode Coating,Team Alpha,1875,1817,58,96.91,1.76,0.3
+2026-09-15,A,Day,Calendering,Team Charlie,2416,2370,46,98.1,1.56,25.0
+2026-09-15,B,Swing,Calendering,Team Delta,2217,2170,47,97.88,1.78,5.0
+2026-09-15,C,Night,Calendering,Team Alpha,2255,2206,49,97.83,1.81,11.5
+2026-09-15,A,Day,Slitting,Team Charlie,2059,2027,32,98.45,1.37,17.7
+2026-09-15,B,Swing,Slitting,Team Delta,2201,2171,30,98.64,1.48,5.2
+2026-09-15,C,Night,Slitting,Team Alpha,1855,1828,27,98.54,1.29,66.5
+2026-09-15,A,Day,Cell Assembly,Team Charlie,1504,1469,35,97.67,4.16,21.3
+2026-09-15,B,Swing,Cell Assembly,Team Delta,1889,1848,41,97.83,4.19,57.4
+2026-09-15,C,Night,Cell Assembly,Team Alpha,2026,1986,40,98.03,3.99,32.4
+2026-09-15,A,Day,Formation,Team Charlie,1807,1796,11,99.39,5.67,12.5
+2026-09-15,B,Swing,Formation,Team Delta,1604,1587,17,98.94,6.01,33.0
+2026-09-15,C,Night,Formation,Team Alpha,1616,1597,19,98.82,5.52,10.1
+2026-09-15,A,Day,Pack,Team Charlie,1639,1628,11,99.33,3.34,7.4
+2026-09-15,B,Swing,Pack,Team Delta,1725,1712,13,99.25,3.55,65.0
+2026-09-15,C,Night,Pack,Team Alpha,1554,1541,13,99.16,3.08,23.1
+2026-09-16,A,Day,Electrode Coating,Team Delta,2438,2395,43,98.24,1.73,5.4
+2026-09-16,B,Swing,Electrode Coating,Team Alpha,2217,2172,45,97.97,1.9,11.4
+2026-09-16,C,Night,Electrode Coating,Team Bravo,2218,2150,68,96.93,1.78,17.8
+2026-09-16,A,Day,Calendering,Team Delta,2224,2197,27,98.79,1.67,34.8
+2026-09-16,B,Swing,Calendering,Team Alpha,2031,1989,42,97.93,1.61,27.7
+2026-09-16,C,Night,Calendering,Team Bravo,1900,1861,39,97.95,1.54,9.6
+2026-09-16,A,Day,Slitting,Team Delta,2052,2017,35,98.29,1.44,64.7
+2026-09-16,B,Swing,Slitting,Team Alpha,1994,1968,26,98.7,1.39,6.9
+2026-09-16,C,Night,Slitting,Team Bravo,2130,2094,36,98.31,1.35,2.0
+2026-09-16,A,Day,Cell Assembly,Team Delta,1869,1821,48,97.43,4.46,79.6
+2026-09-16,B,Swing,Cell Assembly,Team Alpha,1817,1783,34,98.13,4.08,78.1
+2026-09-16,C,Night,Cell Assembly,Team Bravo,1898,1854,44,97.68,4.19,33.4
+2026-09-16,A,Day,Formation,Team Delta,1676,1662,14,99.16,6.31,190.2
+2026-09-16,B,Swing,Formation,Team Alpha,1656,1644,12,99.28,6.24,54.5
+2026-09-16,C,Night,Formation,Team Bravo,1471,1453,18,98.78,5.97,91.8
+2026-09-16,A,Day,Pack,Team Delta,1783,1764,19,98.93,3.76,5.6
+2026-09-16,B,Swing,Pack,Team Alpha,1625,1616,9,99.45,3.58,13.4
+2026-09-16,C,Night,Pack,Team Bravo,1590,1580,10,99.37,3.57,5.4
+2026-09-17,A,Day,Electrode Coating,Team Alpha,2184,2125,59,97.3,1.83,20.7
+2026-09-17,B,Swing,Electrode Coating,Team Bravo,2325,2266,59,97.46,1.66,26.1
+2026-09-17,C,Night,Electrode Coating,Team Charlie,2184,2132,52,97.62,1.82,18.0
+2026-09-17,A,Day,Calendering,Team Alpha,2034,1990,44,97.84,1.45,7.9
+2026-09-17,B,Swing,Calendering,Team Bravo,2007,1964,43,97.86,1.59,16.4
+2026-09-17,C,Night,Calendering,Team Charlie,2100,2045,55,97.38,1.69,30.6
+2026-09-17,A,Day,Slitting,Team Alpha,2094,2059,35,98.33,1.39,12.3
+2026-09-17,B,Swing,Slitting,Team Bravo,1696,1656,40,97.64,1.49,2.7
+2026-09-17,C,Night,Slitting,Team Charlie,2071,2036,35,98.31,1.33,12.0
+2026-09-17,A,Day,Cell Assembly,Team Alpha,1899,1861,38,98.0,4.5,61.7
+2026-09-17,B,Swing,Cell Assembly,Team Bravo,1865,1816,49,97.37,4.46,66.1
+2026-09-17,C,Night,Cell Assembly,Team Charlie,1985,1939,46,97.68,3.8,72.3
+2026-09-17,A,Day,Formation,Team Alpha,1676,1667,9,99.46,6.12,14.3
+2026-09-17,B,Swing,Formation,Team Bravo,1709,1698,11,99.36,6.03,4.9
+2026-09-17,C,Night,Formation,Team Charlie,1724,1708,16,99.07,5.82,22.6
+2026-09-17,A,Day,Pack,Team Alpha,1433,1424,9,99.37,3.8,18.6
+2026-09-17,B,Swing,Pack,Team Bravo,1778,1768,10,99.44,3.35,15.4
+2026-09-17,C,Night,Pack,Team Charlie,1539,1526,13,99.16,3.47,0.6
+2026-09-18,A,Day,Electrode Coating,Team Bravo,2312,2247,65,97.19,1.83,19.6
+2026-09-18,B,Swing,Electrode Coating,Team Charlie,2077,2019,58,97.21,1.64,2.9
+2026-09-18,C,Night,Electrode Coating,Team Delta,2464,2408,56,97.73,1.74,1.5
+2026-09-18,A,Day,Calendering,Team Bravo,2024,1983,41,97.97,1.72,70.4
+2026-09-18,B,Swing,Calendering,Team Charlie,2056,2016,40,98.05,1.65,4.5
+2026-09-18,C,Night,Calendering,Team Delta,2389,2336,53,97.78,1.45,0.2
+2026-09-18,A,Day,Slitting,Team Bravo,2001,1968,33,98.35,1.36,1.4
+2026-09-18,B,Swing,Slitting,Team Charlie,1835,1805,30,98.37,1.4,9.7
+2026-09-18,C,Night,Slitting,Team Delta,2156,2118,38,98.24,1.47,24.7
+2026-09-18,A,Day,Cell Assembly,Team Bravo,1775,1739,36,97.97,4.43,0.6
+2026-09-18,B,Swing,Cell Assembly,Team Charlie,2006,1965,41,97.96,4.49,3.4
+2026-09-18,C,Night,Cell Assembly,Team Delta,1687,1647,40,97.63,4.84,37.5
+2026-09-18,A,Day,Formation,Team Bravo,1607,1595,12,99.25,5.68,184.7
+2026-09-18,B,Swing,Formation,Team Charlie,1741,1720,21,98.79,6.27,28.4
+2026-09-18,C,Night,Formation,Team Delta,1645,1637,8,99.51,5.9,7.1
+2026-09-18,A,Day,Pack,Team Bravo,1515,1504,11,99.27,3.29,26.4
+2026-09-18,B,Swing,Pack,Team Charlie,1730,1712,18,98.96,3.41,15.2
+2026-09-18,C,Night,Pack,Team Delta,1537,1527,10,99.35,3.83,18.9
+2026-09-19,A,Day,Electrode Coating,Team Charlie,1717,1692,25,98.54,1.88,21.1
+2026-09-19,B,Swing,Electrode Coating,Team Delta,1823,1791,32,98.24,1.73,25.1
+2026-09-19,C,Night,Electrode Coating,Team Alpha,1809,1756,53,97.07,1.73,5.4
+2026-09-19,A,Day,Calendering,Team Charlie,1845,1805,40,97.83,1.66,62.3
+2026-09-19,B,Swing,Calendering,Team Delta,1639,1608,31,98.11,1.64,4.9
+2026-09-19,C,Night,Calendering,Team Alpha,2075,2030,45,97.83,1.6,1.9
+2026-09-19,A,Day,Slitting,Team Charlie,1517,1498,19,98.75,1.35,7.4
+2026-09-19,B,Swing,Slitting,Team Delta,1735,1713,22,98.73,1.31,5.3
+2026-09-19,C,Night,Slitting,Team Alpha,1787,1761,26,98.55,1.51,60.8
+2026-09-19,A,Day,Cell Assembly,Team Charlie,1489,1456,33,97.78,4.46,30.5
+2026-09-19,B,Swing,Cell Assembly,Team Delta,1818,1773,45,97.52,4.13,22.1
+2026-09-19,C,Night,Cell Assembly,Team Alpha,1279,1250,29,97.73,3.94,54.1
+2026-09-19,A,Day,Formation,Team Charlie,1287,1274,13,98.99,5.75,13.3
+2026-09-19,B,Swing,Formation,Team Delta,1501,1485,16,98.93,6.04,45.0
+2026-09-19,C,Night,Formation,Team Alpha,1388,1375,13,99.06,6.06,12.9
+2026-09-19,A,Day,Pack,Team Charlie,1258,1244,14,98.89,3.34,3.1
+2026-09-19,B,Swing,Pack,Team Delta,1325,1320,5,99.62,3.71,38.7
+2026-09-19,C,Night,Pack,Team Alpha,1407,1395,12,99.15,3.86,0.8
+2026-09-20,A,Day,Electrode Coating,Team Delta,1741,1700,41,97.65,1.8,84.8
+2026-09-20,B,Swing,Electrode Coating,Team Alpha,1799,1759,40,97.78,1.87,35.1
+2026-09-20,C,Night,Electrode Coating,Team Bravo,1752,1714,38,97.83,1.96,11.1
+2026-09-20,A,Day,Calendering,Team Delta,1893,1857,36,98.1,1.61,14.2
+2026-09-20,B,Swing,Calendering,Team Alpha,1891,1862,29,98.47,1.55,1.2
+2026-09-20,C,Night,Calendering,Team Bravo,1778,1726,52,97.08,1.63,16.0
+2026-09-20,A,Day,Slitting,Team Delta,1547,1523,24,98.45,1.49,14.6
+2026-09-20,B,Swing,Slitting,Team Alpha,1669,1638,31,98.14,1.42,3.6
+2026-09-20,C,Night,Slitting,Team Bravo,1736,1706,30,98.27,1.34,0.5
+2026-09-20,A,Day,Cell Assembly,Team Delta,1351,1326,25,98.15,4.05,17.5
+2026-09-20,B,Swing,Cell Assembly,Team Alpha,1422,1399,23,98.38,4.07,61.7
+2026-09-20,C,Night,Cell Assembly,Team Bravo,1551,1514,37,97.61,4.33,3.8
+2026-09-20,A,Day,Formation,Team Delta,1331,1322,9,99.32,5.78,18.5
+2026-09-20,B,Swing,Formation,Team Alpha,1431,1416,15,98.95,6.32,14.5
+2026-09-20,C,Night,Formation,Team Bravo,1409,1397,12,99.15,6.33,0.2
+2026-09-20,A,Day,Pack,Team Delta,1353,1345,8,99.41,3.62,1.0
+2026-09-20,B,Swing,Pack,Team Alpha,1468,1458,10,99.32,3.75,13.0
+2026-09-20,C,Night,Pack,Team Bravo,1353,1341,12,99.11,3.61,0.9
+2026-09-21,A,Day,Electrode Coating,Team Alpha,2296,2239,57,97.52,1.9,14.8
+2026-09-21,B,Swing,Electrode Coating,Team Bravo,2285,2245,40,98.25,1.83,106.6
+2026-09-21,C,Night,Electrode Coating,Team Charlie,2370,2303,67,97.17,1.77,0.3
+2026-09-21,A,Day,Calendering,Team Alpha,2166,2117,49,97.74,1.38,7.9
+2026-09-21,B,Swing,Calendering,Team Bravo,2261,2214,47,97.92,1.43,4.7
+2026-09-21,C,Night,Calendering,Team Charlie,1927,1890,37,98.08,1.58,9.6
+2026-09-21,A,Day,Slitting,Team Alpha,2150,2114,36,98.33,1.47,55.6
+2026-09-21,B,Swing,Slitting,Team Bravo,2022,1990,32,98.42,1.48,49.9
+2026-09-21,C,Night,Slitting,Team Charlie,2145,2119,26,98.79,1.42,20.1
+2026-09-21,A,Day,Cell Assembly,Team Alpha,1742,1701,41,97.65,4.21,47.7
+2026-09-21,B,Swing,Cell Assembly,Team Bravo,2043,1990,53,97.41,4.36,30.0
+2026-09-21,C,Night,Cell Assembly,Team Charlie,1860,1820,40,97.85,4.37,89.8
+2026-09-21,A,Day,Formation,Team Alpha,1392,1381,11,99.21,6.06,4.7
+2026-09-21,B,Swing,Formation,Team Bravo,1716,1699,17,99.01,5.92,159.7
+2026-09-21,C,Night,Formation,Team Charlie,1662,1642,20,98.8,5.71,38.4
+2026-09-21,A,Day,Pack,Team Alpha,1654,1644,10,99.4,3.5,17.3
+2026-09-21,B,Swing,Pack,Team Bravo,1465,1455,10,99.32,3.6,7.5
+2026-09-21,C,Night,Pack,Team Charlie,1705,1691,14,99.18,3.38,32.9
+2026-09-22,A,Day,Electrode Coating,Team Bravo,2494,2447,47,98.12,1.84,16.0
+2026-09-22,B,Swing,Electrode Coating,Team Charlie,2005,1953,52,97.41,1.81,27.2
+2026-09-22,C,Night,Electrode Coating,Team Delta,2027,1978,49,97.58,2.05,55.8
+2026-09-22,A,Day,Calendering,Team Bravo,2042,2005,37,98.19,1.61,9.2
+2026-09-22,B,Swing,Calendering,Team Charlie,2044,2008,36,98.24,1.57,2.5
+2026-09-22,C,Night,Calendering,Team Delta,2345,2291,54,97.7,1.53,5.4
+2026-09-22,A,Day,Slitting,Team Bravo,1696,1670,26,98.47,1.5,12.2
+2026-09-22,B,Swing,Slitting,Team Charlie,2097,2067,30,98.57,1.25,46.8
+2026-09-22,C,Night,Slitting,Team Delta,2117,2078,39,98.16,1.42,2.6
+2026-09-22,A,Day,Cell Assembly,Team Bravo,1793,1768,25,98.61,4.41,1.2
+2026-09-22,B,Swing,Cell Assembly,Team Charlie,1823,1774,49,97.31,4.55,17.2
+2026-09-22,C,Night,Cell Assembly,Team Delta,1954,1909,45,97.7,4.27,32.6
+2026-09-22,A,Day,Formation,Team Bravo,1657,1641,16,99.03,5.52,26.7
+2026-09-22,B,Swing,Formation,Team Charlie,1912,1896,16,99.16,5.94,32.9
+2026-09-22,C,Night,Formation,Team Delta,1817,1793,24,98.68,5.76,54.4
+2026-09-22,A,Day,Pack,Team Bravo,1805,1792,13,99.28,3.68,34.4
+2026-09-22,B,Swing,Pack,Team Charlie,1718,1702,16,99.07,3.46,16.1
+2026-09-22,C,Night,Pack,Team Delta,1439,1429,10,99.31,3.47,11.1
+2026-09-23,A,Day,Electrode Coating,Team Charlie,2327,2279,48,97.94,1.87,11.8
+2026-09-23,B,Swing,Electrode Coating,Team Delta,2313,2262,51,97.8,1.98,6.7
+2026-09-23,C,Night,Electrode Coating,Team Alpha,2103,2042,61,97.1,1.8,4.3
+2026-09-23,A,Day,Calendering,Team Charlie,1801,1759,42,97.67,1.71,3.4
+2026-09-23,B,Swing,Calendering,Team Delta,2093,2056,37,98.23,1.65,9.3
+2026-09-23,C,Night,Calendering,Team Alpha,2300,2262,38,98.35,1.54,5.8
+2026-09-23,A,Day,Slitting,Team Charlie,1979,1944,35,98.23,1.39,36.7
+2026-09-23,B,Swing,Slitting,Team Delta,2266,2236,30,98.68,1.39,38.9
+2026-09-23,C,Night,Slitting,Team Alpha,2136,2103,33,98.46,1.45,9.9
+2026-09-23,A,Day,Cell Assembly,Team Charlie,1857,1825,32,98.28,4.11,8.0
+2026-09-23,B,Swing,Cell Assembly,Team Delta,1881,1835,46,97.55,3.79,18.3
+2026-09-23,C,Night,Cell Assembly,Team Alpha,1880,1827,53,97.18,4.23,21.1
+2026-09-23,A,Day,Formation,Team Charlie,1436,1426,10,99.3,5.6,11.5
+2026-09-23,B,Swing,Formation,Team Delta,1693,1679,14,99.17,5.73,15.1
+2026-09-23,C,Night,Formation,Team Alpha,1680,1665,15,99.11,5.92,46.5
+2026-09-23,A,Day,Pack,Team Charlie,1698,1685,13,99.23,3.58,7.5
+2026-09-23,B,Swing,Pack,Team Delta,1587,1576,11,99.31,3.74,8.0
+2026-09-23,C,Night,Pack,Team Alpha,1964,1955,9,99.54,3.43,12.1
+2026-09-24,A,Day,Electrode Coating,Team Delta,1920,1883,37,98.07,1.73,37.9
+2026-09-24,B,Swing,Electrode Coating,Team Alpha,2088,2024,64,96.93,1.78,19.5
+2026-09-24,C,Night,Electrode Coating,Team Bravo,2121,2062,59,97.22,1.87,20.6
+2026-09-24,A,Day,Calendering,Team Delta,2226,2181,45,97.98,1.56,7.7
+2026-09-24,B,Swing,Calendering,Team Alpha,2088,2043,45,97.84,1.45,9.0
+2026-09-24,C,Night,Calendering,Team Bravo,2107,2044,63,97.01,1.74,0.7
+2026-09-24,A,Day,Slitting,Team Delta,2048,2024,24,98.83,1.47,10.4
+2026-09-24,B,Swing,Slitting,Team Alpha,1915,1893,22,98.85,1.38,12.0
+2026-09-24,C,Night,Slitting,Team Bravo,2153,2114,39,98.19,1.49,4.3
+2026-09-24,A,Day,Cell Assembly,Team Delta,1637,1603,34,97.92,4.0,42.8
+2026-09-24,B,Swing,Cell Assembly,Team Alpha,1754,1720,34,98.06,4.16,51.4
+2026-09-24,C,Night,Cell Assembly,Team Bravo,2194,2143,51,97.68,4.38,5.9
+2026-09-24,A,Day,Formation,Team Delta,1543,1522,21,98.64,6.0,35.2
+2026-09-24,B,Swing,Formation,Team Alpha,1466,1453,13,99.11,5.67,48.2
+2026-09-24,C,Night,Formation,Team Bravo,1633,1620,13,99.2,5.64,13.1
+2026-09-24,A,Day,Pack,Team Delta,1637,1628,9,99.45,3.41,10.2
+2026-09-24,B,Swing,Pack,Team Alpha,1547,1538,9,99.42,3.45,15.4
+2026-09-24,C,Night,Pack,Team Bravo,1395,1385,10,99.28,3.26,17.6
+2026-09-25,A,Day,Electrode Coating,Team Alpha,2630,2571,59,97.76,1.66,11.7
+2026-09-25,B,Swing,Electrode Coating,Team Bravo,1806,1759,47,97.4,1.78,5.5
+2026-09-25,C,Night,Electrode Coating,Team Charlie,2317,2252,65,97.19,1.8,12.4
+2026-09-25,A,Day,Calendering,Team Alpha,2159,2123,36,98.33,1.69,42.0
+2026-09-25,B,Swing,Calendering,Team Bravo,2133,2104,29,98.64,1.66,32.1
+2026-09-25,C,Night,Calendering,Team Charlie,2500,2445,55,97.8,1.59,17.4
+2026-09-25,A,Day,Slitting,Team Alpha,1867,1830,37,98.02,1.49,47.9
+2026-09-25,B,Swing,Slitting,Team Bravo,1832,1799,33,98.2,1.36,15.5
+2026-09-25,C,Night,Slitting,Team Charlie,2047,2008,39,98.09,1.42,16.9
+2026-09-25,A,Day,Cell Assembly,Team Alpha,1683,1642,41,97.56,4.07,18.1
+2026-09-25,B,Swing,Cell Assembly,Team Bravo,1700,1661,39,97.71,4.33,4.9
+2026-09-25,C,Night,Cell Assembly,Team Charlie,2005,1961,44,97.81,4.14,39.0
+2026-09-25,A,Day,Formation,Team Alpha,1934,1913,21,98.91,6.05,9.8
+2026-09-25,B,Swing,Formation,Team Bravo,1749,1733,16,99.09,5.59,20.7
+2026-09-25,C,Night,Formation,Team Charlie,1726,1709,17,99.02,5.63,4.0
+2026-09-25,A,Day,Pack,Team Alpha,1597,1592,5,99.69,3.38,6.7
+2026-09-25,B,Swing,Pack,Team Bravo,1580,1570,10,99.37,3.47,12.9
+2026-09-25,C,Night,Pack,Team Charlie,1530,1518,12,99.22,3.6,6.5
+2026-09-26,A,Day,Electrode Coating,Team Bravo,1855,1813,42,97.74,1.82,0.8
+2026-09-26,B,Swing,Electrode Coating,Team Charlie,1855,1799,56,96.98,1.6,1.1
+2026-09-26,C,Night,Electrode Coating,Team Delta,1793,1750,43,97.6,1.9,25.0
+2026-09-26,A,Day,Calendering,Team Bravo,2110,2075,35,98.34,1.6,1.0
+2026-09-26,B,Swing,Calendering,Team Charlie,1753,1718,35,98.0,1.65,21.8
+2026-09-26,C,Night,Calendering,Team Delta,1994,1959,35,98.24,1.6,0.9
+2026-09-26,A,Day,Slitting,Team Bravo,1832,1812,20,98.91,1.35,14.7
+2026-09-26,B,Swing,Slitting,Team Charlie,1687,1655,32,98.1,1.47,2.0
+2026-09-26,C,Night,Slitting,Team Delta,1690,1657,33,98.05,1.33,0.9
+2026-09-26,A,Day,Cell Assembly,Team Bravo,1952,1917,35,98.21,4.26,39.8
+2026-09-26,B,Swing,Cell Assembly,Team Charlie,1481,1447,34,97.7,4.51,48.6
+2026-09-26,C,Night,Cell Assembly,Team Delta,1585,1538,47,97.03,3.92,178.1
+2026-09-26,A,Day,Formation,Team Bravo,1434,1419,15,98.95,6.15,81.2
+2026-09-26,B,Swing,Formation,Team Charlie,1321,1305,16,98.79,5.85,2.3
+2026-09-26,C,Night,Formation,Team Delta,1281,1271,10,99.22,6.71,14.5
+2026-09-26,A,Day,Pack,Team Bravo,1469,1458,11,99.25,3.64,2.8
+2026-09-26,B,Swing,Pack,Team Charlie,1137,1127,10,99.12,3.56,47.1
+2026-09-26,C,Night,Pack,Team Delta,1360,1348,12,99.12,3.66,15.8
+2026-09-27,A,Day,Electrode Coating,Team Charlie,1852,1823,29,98.43,1.92,48.3
+2026-09-27,B,Swing,Electrode Coating,Team Delta,1691,1650,41,97.58,1.74,2.9
+2026-09-27,C,Night,Electrode Coating,Team Alpha,1874,1821,53,97.17,1.72,41.5
+2026-09-27,A,Day,Calendering,Team Charlie,1522,1490,32,97.9,1.54,12.3
+2026-09-27,B,Swing,Calendering,Team Delta,1944,1907,37,98.1,1.56,16.7
+2026-09-27,C,Night,Calendering,Team Alpha,1603,1571,32,98.0,1.51,6.0
+2026-09-27,A,Day,Slitting,Team Charlie,1569,1548,21,98.66,1.5,14.2
+2026-09-27,B,Swing,Slitting,Team Delta,1607,1584,23,98.57,1.39,5.3
+2026-09-27,C,Night,Slitting,Team Alpha,1761,1733,28,98.41,1.38,34.9
+2026-09-27,A,Day,Cell Assembly,Team Charlie,1531,1503,28,98.17,4.2,0.9
+2026-09-27,B,Swing,Cell Assembly,Team Delta,1575,1536,39,97.52,4.25,0.2
+2026-09-27,C,Night,Cell Assembly,Team Alpha,1542,1507,35,97.73,3.89,1.2
+2026-09-27,A,Day,Formation,Team Charlie,1657,1644,13,99.22,5.64,51.0
+2026-09-27,B,Swing,Formation,Team Delta,1448,1436,12,99.17,5.93,5.3
+2026-09-27,C,Night,Formation,Team Alpha,1341,1327,14,98.96,5.32,37.9
+2026-09-27,A,Day,Pack,Team Charlie,1248,1241,7,99.44,3.37,12.9
+2026-09-27,B,Swing,Pack,Team Delta,1319,1308,11,99.17,3.4,26.5
+2026-09-27,C,Night,Pack,Team Alpha,1236,1227,9,99.27,3.81,13.5
+2026-09-28,A,Day,Electrode Coating,Team Delta,2542,2483,59,97.68,1.83,24.1
+2026-09-28,B,Swing,Electrode Coating,Team Alpha,2481,2415,66,97.34,1.82,3.3
+2026-09-28,C,Night,Electrode Coating,Team Bravo,2191,2128,63,97.12,1.76,26.6
+2026-09-28,A,Day,Calendering,Team Delta,1814,1780,34,98.13,1.71,3.6
+2026-09-28,B,Swing,Calendering,Team Alpha,2161,2118,43,98.01,1.71,4.8
+2026-09-28,C,Night,Calendering,Team Bravo,1848,1800,48,97.4,1.6,4.7
+2026-09-28,A,Day,Slitting,Team Delta,1846,1821,25,98.65,1.42,114.3
+2026-09-28,B,Swing,Slitting,Team Alpha,2224,2184,40,98.2,1.4,17.8
+2026-09-28,C,Night,Slitting,Team Bravo,1957,1917,40,97.96,1.36,0.4
+2026-09-28,A,Day,Cell Assembly,Team Delta,1798,1764,34,98.11,4.13,44.5
+2026-09-28,B,Swing,Cell Assembly,Team Alpha,1873,1831,42,97.76,4.25,39.2
+2026-09-28,C,Night,Cell Assembly,Team Bravo,2053,2001,52,97.47,4.01,9.5
+2026-09-28,A,Day,Formation,Team Delta,1631,1621,10,99.39,5.55,46.6
+2026-09-28,B,Swing,Formation,Team Alpha,1562,1551,11,99.3,5.72,27.6
+2026-09-28,C,Night,Formation,Team Bravo,1829,1815,14,99.23,6.24,27.9
+2026-09-28,A,Day,Pack,Team Delta,1640,1630,10,99.39,3.48,11.0
+2026-09-28,B,Swing,Pack,Team Alpha,1783,1773,10,99.44,3.66,4.5
+2026-09-28,C,Night,Pack,Team Bravo,1638,1627,11,99.33,3.31,6.7
+2026-09-29,A,Day,Electrode Coating,Team Alpha,2203,2156,47,97.87,1.56,39.4
+2026-09-29,B,Swing,Electrode Coating,Team Bravo,2513,2455,58,97.69,1.95,0.9
+2026-09-29,C,Night,Electrode Coating,Team Charlie,2256,2196,60,97.34,1.78,31.9
+2026-09-29,A,Day,Calendering,Team Alpha,2174,2128,46,97.88,1.59,6.7
+2026-09-29,B,Swing,Calendering,Team Bravo,1949,1908,41,97.9,1.4,19.0
+2026-09-29,C,Night,Calendering,Team Charlie,2178,2123,55,97.47,1.64,11.3
+2026-09-29,A,Day,Slitting,Team Alpha,1953,1923,30,98.46,1.45,11.2
+2026-09-29,B,Swing,Slitting,Team Bravo,2007,1975,32,98.41,1.4,14.0
+2026-09-29,C,Night,Slitting,Team Charlie,2015,1967,48,97.62,1.54,17.4
+2026-09-29,A,Day,Cell Assembly,Team Alpha,1885,1843,42,97.77,3.97,17.4
+2026-09-29,B,Swing,Cell Assembly,Team Bravo,1699,1661,38,97.76,3.98,106.7
+2026-09-29,C,Night,Cell Assembly,Team Charlie,1649,1617,32,98.06,4.1,22.5
+2026-09-29,A,Day,Formation,Team Alpha,1692,1676,16,99.05,5.77,22.9
+2026-09-29,B,Swing,Formation,Team Bravo,1719,1704,15,99.13,5.97,79.3
+2026-09-29,C,Night,Formation,Team Charlie,1605,1581,24,98.5,6.76,96.0
+2026-09-29,A,Day,Pack,Team Alpha,1586,1569,17,98.93,3.42,105.3
+2026-09-29,B,Swing,Pack,Team Bravo,1459,1451,8,99.45,3.78,4.4
+2026-09-29,C,Night,Pack,Team Charlie,1407,1395,12,99.15,3.47,5.6
+2026-09-30,A,Day,Electrode Coating,Team Bravo,2263,2212,51,97.75,1.86,1.5
+2026-09-30,B,Swing,Electrode Coating,Team Charlie,2058,2010,48,97.67,1.85,36.4
+2026-09-30,C,Night,Electrode Coating,Team Delta,2040,1981,59,97.11,1.8,23.1
+2026-09-30,A,Day,Calendering,Team Bravo,2073,2025,48,97.68,1.58,14.4
+2026-09-30,B,Swing,Calendering,Team Charlie,2091,2050,41,98.04,1.58,3.4
+2026-09-30,C,Night,Calendering,Team Delta,2184,2139,45,97.94,1.49,49.7
+2026-09-30,A,Day,Slitting,Team Bravo,2257,2220,37,98.36,1.48,5.2
+2026-09-30,B,Swing,Slitting,Team Charlie,2104,2070,34,98.38,1.38,37.0
+2026-09-30,C,Night,Slitting,Team Delta,1863,1834,29,98.44,1.42,32.4
+2026-09-30,A,Day,Cell Assembly,Team Bravo,1786,1736,50,97.2,4.44,16.6
+2026-09-30,B,Swing,Cell Assembly,Team Charlie,1797,1758,39,97.83,4.4,44.1
+2026-09-30,C,Night,Cell Assembly,Team Delta,1794,1753,41,97.71,4.24,20.8
+2026-09-30,A,Day,Formation,Team Bravo,1480,1465,15,98.99,5.78,18.6
+2026-09-30,B,Swing,Formation,Team Charlie,1491,1479,12,99.2,5.66,0.6
+2026-09-30,C,Night,Formation,Team Delta,1656,1640,16,99.03,5.94,31.6
+2026-09-30,A,Day,Pack,Team Bravo,1532,1525,7,99.54,3.46,2.9
+2026-09-30,B,Swing,Pack,Team Charlie,1484,1471,13,99.12,3.44,168.0
+2026-09-30,C,Night,Pack,Team Delta,1543,1533,10,99.35,3.66,0.6
+2026-10-01,A,Day,Electrode Coating,Team Charlie,2151,2098,53,97.54,1.84,29.5
+2026-10-01,B,Swing,Electrode Coating,Team Delta,2006,1969,37,98.16,1.72,6.7
+2026-10-01,C,Night,Electrode Coating,Team Alpha,2418,2365,53,97.81,1.87,10.7
+2026-10-01,A,Day,Calendering,Team Charlie,2301,2251,50,97.83,1.61,3.6
+2026-10-01,B,Swing,Calendering,Team Delta,1879,1847,32,98.3,1.49,8.4
+2026-10-01,C,Night,Calendering,Team Alpha,2390,2339,51,97.87,1.64,4.7
+2026-10-01,A,Day,Slitting,Team Charlie,1878,1853,25,98.67,1.39,36.5
+2026-10-01,B,Swing,Slitting,Team Delta,1867,1843,24,98.71,1.39,94.3
+2026-10-01,C,Night,Slitting,Team Alpha,1893,1858,35,98.15,1.44,1.6
+2026-10-01,A,Day,Cell Assembly,Team Charlie,1405,1370,35,97.51,4.11,54.4
+2026-10-01,B,Swing,Cell Assembly,Team Delta,1828,1787,41,97.76,3.84,16.9
+2026-10-01,C,Night,Cell Assembly,Team Alpha,1575,1526,49,96.89,4.19,22.9
+2026-10-01,A,Day,Formation,Team Charlie,1578,1563,15,99.05,5.92,27.7
+2026-10-01,B,Swing,Formation,Team Delta,1757,1744,13,99.26,5.76,15.4
+2026-10-01,C,Night,Formation,Team Alpha,1747,1728,19,98.91,5.87,9.4
+2026-10-01,A,Day,Pack,Team Charlie,1548,1533,15,99.03,3.32,12.3
+2026-10-01,B,Swing,Pack,Team Delta,1748,1735,13,99.26,3.64,100.9
+2026-10-01,C,Night,Pack,Team Alpha,1456,1442,14,99.04,3.5,16.3
+2026-10-02,A,Day,Electrode Coating,Team Delta,2022,1977,45,97.77,1.71,57.1
+2026-10-02,B,Swing,Electrode Coating,Team Alpha,2196,2151,45,97.95,1.78,38.8
+2026-10-02,C,Night,Electrode Coating,Team Bravo,2148,2090,58,97.3,1.83,38.2
+2026-10-02,A,Day,Calendering,Team Delta,2053,2010,43,97.91,1.7,45.6
+2026-10-02,B,Swing,Calendering,Team Alpha,2116,2077,39,98.16,1.58,7.5
+2026-10-02,C,Night,Calendering,Team Bravo,2180,2127,53,97.57,1.49,10.6
+2026-10-02,A,Day,Slitting,Team Delta,1859,1844,15,99.19,1.51,25.9
+2026-10-02,B,Swing,Slitting,Team Alpha,1958,1926,32,98.37,1.44,4.6
+2026-10-02,C,Night,Slitting,Team Bravo,1968,1938,30,98.48,1.35,6.1
+2026-10-02,A,Day,Cell Assembly,Team Delta,1837,1806,31,98.31,4.22,154.3
+2026-10-02,B,Swing,Cell Assembly,Team Alpha,1867,1827,40,97.86,4.16,34.4
+2026-10-02,C,Night,Cell Assembly,Team Bravo,1800,1750,50,97.22,3.93,35.4
+2026-10-02,A,Day,Formation,Team Delta,1767,1754,13,99.26,5.81,76.5
+2026-10-02,B,Swing,Formation,Team Alpha,1604,1585,19,98.82,5.43,15.0
+2026-10-02,C,Night,Formation,Team Bravo,1569,1552,17,98.92,6.62,6.6
+2026-10-02,A,Day,Pack,Team Delta,1589,1579,10,99.37,3.49,7.1
+2026-10-02,B,Swing,Pack,Team Alpha,1466,1456,10,99.32,3.52,1.1
+2026-10-02,C,Night,Pack,Team Bravo,1450,1438,12,99.17,3.39,1.6
+2026-10-03,A,Day,Electrode Coating,Team Alpha,1834,1791,43,97.66,1.67,8.4
+2026-10-03,B,Swing,Electrode Coating,Team Bravo,1950,1906,44,97.74,1.74,0.9
+2026-10-03,C,Night,Electrode Coating,Team Charlie,1928,1877,51,97.35,1.89,24.4
+2026-10-03,A,Day,Calendering,Team Alpha,1679,1656,23,98.63,1.59,57.1
+2026-10-03,B,Swing,Calendering,Team Bravo,1752,1718,34,98.06,1.68,5.2
+2026-10-03,C,Night,Calendering,Team Charlie,1605,1562,43,97.32,1.64,9.8
+2026-10-03,A,Day,Slitting,Team Alpha,1566,1543,23,98.53,1.39,87.0
+2026-10-03,B,Swing,Slitting,Team Bravo,1615,1591,24,98.51,1.44,17.8
+2026-10-03,C,Night,Slitting,Team Charlie,1492,1469,23,98.46,1.43,2.9
+2026-10-03,A,Day,Cell Assembly,Team Alpha,1643,1609,34,97.93,4.57,2.1
+2026-10-03,B,Swing,Cell Assembly,Team Bravo,1524,1500,24,98.43,4.33,46.0
+2026-10-03,C,Night,Cell Assembly,Team Charlie,1546,1513,33,97.87,4.13,78.8
+2026-10-03,A,Day,Formation,Team Alpha,1474,1461,13,99.12,6.21,16.2
+2026-10-03,B,Swing,Formation,Team Bravo,1350,1336,14,98.96,6.16,54.4
+2026-10-03,C,Night,Formation,Team Charlie,1322,1305,17,98.71,6.24,38.8
+2026-10-03,A,Day,Pack,Team Alpha,1140,1134,6,99.47,3.49,1.4
+2026-10-03,B,Swing,Pack,Team Bravo,1392,1383,9,99.35,3.67,134.6
+2026-10-03,C,Night,Pack,Team Charlie,1305,1293,12,99.08,3.52,13.4
+2026-10-04,A,Day,Electrode Coating,Team Bravo,1870,1823,47,97.49,1.96,14.6
+2026-10-04,B,Swing,Electrode Coating,Team Charlie,1822,1781,41,97.75,1.78,25.2
+2026-10-04,C,Night,Electrode Coating,Team Delta,1682,1636,46,97.27,1.78,11.7
+2026-10-04,A,Day,Calendering,Team Bravo,1847,1815,32,98.27,1.69,6.2
+2026-10-04,B,Swing,Calendering,Team Charlie,1950,1914,36,98.15,1.47,0.0
+2026-10-04,C,Night,Calendering,Team Delta,1748,1706,42,97.6,1.5,12.5
+2026-10-04,A,Day,Slitting,Team Bravo,2011,1981,30,98.51,1.29,5.4
+2026-10-04,B,Swing,Slitting,Team Charlie,1743,1718,25,98.57,1.43,11.8
+2026-10-04,C,Night,Slitting,Team Delta,1482,1459,23,98.45,1.4,15.5
+2026-10-04,A,Day,Cell Assembly,Team Bravo,1441,1410,31,97.85,4.32,43.3
+2026-10-04,B,Swing,Cell Assembly,Team Charlie,1589,1560,29,98.17,4.37,7.6
+2026-10-04,C,Night,Cell Assembly,Team Delta,1562,1530,32,97.95,3.98,80.0
+2026-10-04,A,Day,Formation,Team Bravo,1608,1599,9,99.44,6.24,6.8
+2026-10-04,B,Swing,Formation,Team Charlie,1172,1159,13,98.89,5.94,67.3
+2026-10-04,C,Night,Formation,Team Delta,1356,1340,16,98.82,5.85,4.5
+2026-10-04,A,Day,Pack,Team Bravo,1226,1218,8,99.35,3.53,3.0
+2026-10-04,B,Swing,Pack,Team Charlie,1292,1283,9,99.3,3.43,3.7
+2026-10-04,C,Night,Pack,Team Delta,1429,1415,14,99.02,3.36,24.1
+2026-10-05,A,Day,Electrode Coating,Team Charlie,2193,2156,37,98.31,1.74,30.6
+2026-10-05,B,Swing,Electrode Coating,Team Delta,2223,2164,59,97.35,1.83,8.1
+2026-10-05,C,Night,Electrode Coating,Team Alpha,2023,1974,49,97.58,1.86,1.6
+2026-10-05,A,Day,Calendering,Team Charlie,2002,1969,33,98.35,1.49,28.4
+2026-10-05,B,Swing,Calendering,Team Delta,2325,2278,47,97.98,1.5,23.1
+2026-10-05,C,Night,Calendering,Team Alpha,2086,2041,45,97.84,1.63,71.7
+2026-10-05,A,Day,Slitting,Team Charlie,1911,1876,35,98.17,1.41,4.6
+2026-10-05,B,Swing,Slitting,Team Delta,2149,2106,43,98.0,1.43,1.5
+2026-10-05,C,Night,Slitting,Team Alpha,2214,2172,42,98.1,1.44,48.1
+2026-10-05,A,Day,Cell Assembly,Team Charlie,1911,1865,46,97.59,4.12,64.7
+2026-10-05,B,Swing,Cell Assembly,Team Delta,1557,1528,29,98.14,4.1,1.3
+2026-10-05,C,Night,Cell Assembly,Team Alpha,1400,1370,30,97.86,4.4,22.1
+2026-10-05,A,Day,Formation,Team Charlie,1446,1436,10,99.31,6.21,13.0
+2026-10-05,B,Swing,Formation,Team Delta,1505,1495,10,99.34,6.23,5.8
+2026-10-05,C,Night,Formation,Team Alpha,1722,1705,17,99.01,6.11,34.1
+2026-10-05,A,Day,Pack,Team Charlie,1576,1570,6,99.62,3.39,1.5
+2026-10-05,B,Swing,Pack,Team Delta,1534,1525,9,99.41,3.21,15.6
+2026-10-05,C,Night,Pack,Team Alpha,1487,1476,11,99.26,3.33,9.6
+2026-10-06,A,Day,Electrode Coating,Team Delta,2138,2088,50,97.66,1.78,15.9
+2026-10-06,B,Swing,Electrode Coating,Team Alpha,2150,2094,56,97.4,1.9,1.1
+2026-10-06,C,Night,Electrode Coating,Team Bravo,2059,2007,52,97.47,1.88,1.5
+2026-10-06,A,Day,Calendering,Team Delta,2125,2090,35,98.35,1.66,8.7
+2026-10-06,B,Swing,Calendering,Team Alpha,1875,1836,39,97.92,1.43,0.7
+2026-10-06,C,Night,Calendering,Team Bravo,1800,1757,43,97.61,1.69,1.6
+2026-10-06,A,Day,Slitting,Team Delta,1759,1727,32,98.18,1.35,3.6
+2026-10-06,B,Swing,Slitting,Team Alpha,2038,2010,28,98.63,1.34,1.9
+2026-10-06,C,Night,Slitting,Team Bravo,1944,1916,28,98.56,1.41,32.9
+2026-10-06,A,Day,Cell Assembly,Team Delta,1824,1791,33,98.19,4.48,21.7
+2026-10-06,B,Swing,Cell Assembly,Team Alpha,1695,1665,30,98.23,4.49,34.5
+2026-10-06,C,Night,Cell Assembly,Team Bravo,1764,1726,38,97.85,4.24,18.3
+2026-10-06,A,Day,Formation,Team Delta,1562,1549,13,99.17,6.57,23.8
+2026-10-06,B,Swing,Formation,Team Alpha,1663,1649,14,99.16,6.13,2.2
+2026-10-06,C,Night,Formation,Team Bravo,1769,1753,16,99.1,6.29,4.1
+2026-10-06,A,Day,Pack,Team Delta,1496,1487,9,99.4,3.47,12.8
+2026-10-06,B,Swing,Pack,Team Alpha,1661,1650,11,99.34,3.75,5.2
+2026-10-06,C,Night,Pack,Team Bravo,1737,1718,19,98.91,3.61,9.6
+2026-10-07,A,Day,Electrode Coating,Team Alpha,2431,2380,51,97.9,1.91,25.2
+2026-10-07,B,Swing,Electrode Coating,Team Bravo,2149,2105,44,97.95,1.92,37.6
+2026-10-07,C,Night,Electrode Coating,Team Charlie,2086,2043,43,97.94,1.92,11.5
+2026-10-07,A,Day,Calendering,Team Alpha,2250,2205,45,98.0,1.58,7.3
+2026-10-07,B,Swing,Calendering,Team Bravo,2196,2160,36,98.36,1.73,15.0
+2026-10-07,C,Night,Calendering,Team Charlie,2122,2086,36,98.3,1.74,26.3
+2026-10-07,A,Day,Slitting,Team Alpha,2091,2050,41,98.04,1.39,2.0
+2026-10-07,B,Swing,Slitting,Team Bravo,2273,2233,40,98.24,1.59,20.2
+2026-10-07,C,Night,Slitting,Team Charlie,2084,2042,42,97.98,1.35,13.4
+2026-10-07,A,Day,Cell Assembly,Team Alpha,1887,1854,33,98.25,3.81,16.9
+2026-10-07,B,Swing,Cell Assembly,Team Bravo,1951,1900,51,97.39,4.87,137.6
+2026-10-07,C,Night,Cell Assembly,Team Charlie,1668,1625,43,97.42,4.36,24.9
+2026-10-07,A,Day,Formation,Team Alpha,1907,1894,13,99.32,6.13,26.4
+2026-10-07,B,Swing,Formation,Team Bravo,1623,1610,13,99.2,5.83,8.6
+2026-10-07,C,Night,Formation,Team Charlie,1362,1350,12,99.12,6.17,13.7
+2026-10-07,A,Day,Pack,Team Alpha,1631,1623,8,99.51,3.45,10.1
+2026-10-07,B,Swing,Pack,Team Bravo,1628,1614,14,99.14,3.49,14.7
+2026-10-07,C,Night,Pack,Team Charlie,1575,1568,7,99.56,3.57,1.3
+2026-10-08,A,Day,Electrode Coating,Team Bravo,2380,2337,43,98.19,1.66,16.9
+2026-10-08,B,Swing,Electrode Coating,Team Charlie,2215,2159,56,97.47,1.74,5.4
+2026-10-08,C,Night,Electrode Coating,Team Delta,2088,2034,54,97.41,1.77,53.8
+2026-10-08,A,Day,Calendering,Team Bravo,2247,2197,50,97.77,1.56,1.1
+2026-10-08,B,Swing,Calendering,Team Charlie,2208,2158,50,97.74,1.56,35.3
+2026-10-08,C,Night,Calendering,Team Delta,2115,2069,46,97.83,1.64,15.5
+2026-10-08,A,Day,Slitting,Team Bravo,2046,2013,33,98.39,1.41,1.9
+2026-10-08,B,Swing,Slitting,Team Charlie,2057,2022,35,98.3,1.32,9.0
+2026-10-08,C,Night,Slitting,Team Delta,2162,2124,38,98.24,1.47,39.1
+2026-10-08,A,Day,Cell Assembly,Team Bravo,1844,1812,32,98.26,4.24,94.4
+2026-10-08,B,Swing,Cell Assembly,Team Charlie,1699,1665,34,98.0,4.29,58.5
+2026-10-08,C,Night,Cell Assembly,Team Delta,1758,1709,49,97.21,3.9,1.9
+2026-10-08,A,Day,Formation,Team Bravo,1821,1797,24,98.68,5.56,51.3
+2026-10-08,B,Swing,Formation,Team Charlie,1927,1905,22,98.86,6.11,15.1
+2026-10-08,C,Night,Formation,Team Delta,1875,1854,21,98.88,5.81,47.8
+2026-10-08,A,Day,Pack,Team Bravo,1554,1542,12,99.23,3.32,16.2
+2026-10-08,B,Swing,Pack,Team Charlie,1670,1654,16,99.04,3.62,3.3
+2026-10-08,C,Night,Pack,Team Delta,1446,1435,11,99.24,3.8,17.2
+2026-10-09,A,Day,Electrode Coating,Team Charlie,2009,1967,42,97.91,1.8,35.1
+2026-10-09,B,Swing,Electrode Coating,Team Delta,2501,2437,64,97.44,1.78,12.7
+2026-10-09,C,Night,Electrode Coating,Team Alpha,2175,2121,54,97.52,1.88,24.1
+2026-10-09,A,Day,Calendering,Team Charlie,2124,2080,44,97.93,1.58,2.2
+2026-10-09,B,Swing,Calendering,Team Delta,2079,2033,46,97.79,1.55,36.6
+2026-10-09,C,Night,Calendering,Team Alpha,2251,2195,56,97.51,1.54,53.2
+2026-10-09,A,Day,Slitting,Team Charlie,2143,2105,38,98.23,1.35,10.3
+2026-10-09,B,Swing,Slitting,Team Delta,1972,1937,35,98.23,1.31,78.0
+2026-10-09,C,Night,Slitting,Team Alpha,2200,2169,31,98.59,1.34,75.7
+2026-10-09,A,Day,Cell Assembly,Team Charlie,1831,1789,42,97.71,4.39,5.9
+2026-10-09,B,Swing,Cell Assembly,Team Delta,1706,1674,32,98.12,4.21,16.4
+2026-10-09,C,Night,Cell Assembly,Team Alpha,1877,1833,44,97.66,4.85,18.8
+2026-10-09,A,Day,Formation,Team Charlie,2049,2029,20,99.02,6.19,15.8
+2026-10-09,B,Swing,Formation,Team Delta,1583,1567,16,98.99,5.84,45.7
+2026-10-09,C,Night,Formation,Team Alpha,1715,1695,20,98.83,6.29,4.2
+2026-10-09,A,Day,Pack,Team Charlie,1868,1846,22,98.82,3.19,9.0
+2026-10-09,B,Swing,Pack,Team Delta,1637,1623,14,99.14,3.6,7.2
+2026-10-09,C,Night,Pack,Team Alpha,1424,1419,5,99.65,3.46,13.5
+2026-10-10,A,Day,Electrode Coating,Team Delta,2021,1983,38,98.12,1.82,181.4
+2026-10-10,B,Swing,Electrode Coating,Team Alpha,2057,2000,57,97.23,1.8,81.2
+2026-10-10,C,Night,Electrode Coating,Team Bravo,1747,1704,43,97.54,1.99,113.0
+2026-10-10,A,Day,Calendering,Team Delta,1938,1902,36,98.14,1.75,0.4
+2026-10-10,B,Swing,Calendering,Team Alpha,2015,1963,52,97.42,1.65,1.3
+2026-10-10,C,Night,Calendering,Team Bravo,1888,1849,39,97.93,1.51,2.9
+2026-10-10,A,Day,Slitting,Team Delta,1509,1487,22,98.54,1.43,25.9
+2026-10-10,B,Swing,Slitting,Team Alpha,1798,1768,30,98.33,1.48,15.4
+2026-10-10,C,Night,Slitting,Team Bravo,1666,1638,28,98.32,1.32,18.1
+2026-10-10,A,Day,Cell Assembly,Team Delta,1334,1306,28,97.9,3.99,77.9
+2026-10-10,B,Swing,Cell Assembly,Team Alpha,1202,1176,26,97.84,4.24,12.9
+2026-10-10,C,Night,Cell Assembly,Team Bravo,1682,1643,39,97.68,4.14,4.6
+2026-10-10,A,Day,Formation,Team Delta,1571,1565,6,99.62,6.24,7.8
+2026-10-10,B,Swing,Formation,Team Alpha,1644,1624,20,98.78,6.49,6.1
+2026-10-10,C,Night,Formation,Team Bravo,1483,1466,17,98.85,5.99,179.2
+2026-10-10,A,Day,Pack,Team Delta,1329,1317,12,99.1,3.63,41.4
+2026-10-10,B,Swing,Pack,Team Alpha,1437,1429,8,99.44,3.54,0.4
+2026-10-10,C,Night,Pack,Team Bravo,1300,1288,12,99.08,3.46,18.1
+2026-10-11,A,Day,Electrode Coating,Team Alpha,1859,1809,50,97.31,1.8,20.3
+2026-10-11,B,Swing,Electrode Coating,Team Bravo,1574,1541,33,97.9,1.8,4.9
+2026-10-11,C,Night,Electrode Coating,Team Charlie,1894,1848,46,97.57,1.89,38.5
+2026-10-11,A,Day,Calendering,Team Alpha,1577,1540,37,97.65,1.51,15.7
+2026-10-11,B,Swing,Calendering,Team Bravo,1871,1831,40,97.86,1.62,53.8
+2026-10-11,C,Night,Calendering,Team Charlie,1949,1914,35,98.2,1.73,15.9
+2026-10-11,A,Day,Slitting,Team Alpha,1788,1760,28,98.43,1.45,45.0
+2026-10-11,B,Swing,Slitting,Team Bravo,1569,1546,23,98.53,1.4,12.4
+2026-10-11,C,Night,Slitting,Team Charlie,1667,1637,30,98.2,1.37,3.2
+2026-10-11,A,Day,Cell Assembly,Team Alpha,1602,1561,41,97.44,4.45,155.9
+2026-10-11,B,Swing,Cell Assembly,Team Bravo,1520,1483,37,97.57,4.32,8.8
+2026-10-11,C,Night,Cell Assembly,Team Charlie,1633,1603,30,98.16,4.26,67.4
+2026-10-11,A,Day,Formation,Team Alpha,1384,1372,12,99.13,5.93,12.8
+2026-10-11,B,Swing,Formation,Team Bravo,1470,1457,13,99.12,6.22,23.4
+2026-10-11,C,Night,Formation,Team Charlie,1319,1311,8,99.39,5.98,19.8
+2026-10-11,A,Day,Pack,Team Alpha,1295,1287,8,99.38,3.48,29.5
+2026-10-11,B,Swing,Pack,Team Bravo,1415,1408,7,99.51,3.46,6.3
+2026-10-11,C,Night,Pack,Team Charlie,1368,1351,17,98.76,3.47,28.4
+2026-10-12,A,Day,Electrode Coating,Team Bravo,2100,2054,46,97.81,1.71,9.8
+2026-10-12,B,Swing,Electrode Coating,Team Charlie,2116,2069,47,97.78,1.72,49.3
+2026-10-12,C,Night,Electrode Coating,Team Delta,2546,2475,71,97.21,2.02,14.4
+2026-10-12,A,Day,Calendering,Team Bravo,2033,1993,40,98.03,1.64,39.7
+2026-10-12,B,Swing,Calendering,Team Charlie,2237,2197,40,98.21,1.51,14.3
+2026-10-12,C,Night,Calendering,Team Delta,1917,1870,47,97.55,1.58,0.6
+2026-10-12,A,Day,Slitting,Team Bravo,2128,2089,39,98.17,1.5,0.6
+2026-10-12,B,Swing,Slitting,Team Charlie,1992,1958,34,98.29,1.51,11.5
+2026-10-12,C,Night,Slitting,Team Delta,2293,2171,122,94.68,1.38,20.4
+2026-10-12,A,Day,Cell Assembly,Team Bravo,2013,1963,50,97.52,4.31,25.2
+2026-10-12,B,Swing,Cell Assembly,Team Charlie,1790,1752,38,97.88,4.3,14.6
+2026-10-12,C,Night,Cell Assembly,Team Delta,1999,1952,47,97.65,4.13,27.8
+2026-10-12,A,Day,Formation,Team Bravo,1704,1687,17,99.0,5.92,31.8
+2026-10-12,B,Swing,Formation,Team Charlie,1857,1842,15,99.19,5.99,31.8
+2026-10-12,C,Night,Formation,Team Delta,1502,1491,11,99.27,5.81,50.5
+2026-10-12,A,Day,Pack,Team Bravo,1845,1835,10,99.46,3.44,23.1
+2026-10-12,B,Swing,Pack,Team Charlie,1678,1659,19,98.87,3.62,17.4
+2026-10-12,C,Night,Pack,Team Delta,1540,1536,4,99.74,3.51,12.9
+2026-10-13,A,Day,Electrode Coating,Team Charlie,2091,2037,54,97.42,1.79,52.3
+2026-10-13,B,Swing,Electrode Coating,Team Delta,2129,2077,52,97.56,1.68,18.2
+2026-10-13,C,Night,Electrode Coating,Team Alpha,2181,2115,66,96.97,1.96,3.9
+2026-10-13,A,Day,Calendering,Team Charlie,1585,1554,31,98.04,1.7,17.9
+2026-10-13,B,Swing,Calendering,Team Delta,2376,2334,42,98.23,1.78,10.0
+2026-10-13,C,Night,Calendering,Team Alpha,2001,1952,49,97.55,1.61,16.6
+2026-10-13,A,Day,Slitting,Team Charlie,2121,2091,30,98.59,1.34,17.3
+2026-10-13,B,Swing,Slitting,Team Delta,1979,1944,35,98.23,1.33,17.8
+2026-10-13,C,Night,Slitting,Team Alpha,1834,1741,93,94.93,1.4,92.3
+2026-10-13,A,Day,Cell Assembly,Team Charlie,1565,1531,34,97.83,4.02,39.8
+2026-10-13,B,Swing,Cell Assembly,Team Delta,1950,1901,49,97.49,4.19,48.7
+2026-10-13,C,Night,Cell Assembly,Team Alpha,1816,1758,58,96.81,4.24,24.9
+2026-10-13,A,Day,Formation,Team Charlie,1748,1735,13,99.26,6.04,33.7
+2026-10-13,B,Swing,Formation,Team Delta,1951,1937,14,99.28,6.29,24.1
+2026-10-13,C,Night,Formation,Team Alpha,1674,1658,16,99.04,5.29,26.7
+2026-10-13,A,Day,Pack,Team Charlie,1441,1429,12,99.17,3.92,1.9
+2026-10-13,B,Swing,Pack,Team Delta,1361,1348,13,99.04,3.6,34.8
+2026-10-13,C,Night,Pack,Team Alpha,1443,1426,17,98.82,3.31,8.3
+2026-10-14,A,Day,Electrode Coating,Team Delta,2259,2199,60,97.34,1.78,3.2
+2026-10-14,B,Swing,Electrode Coating,Team Alpha,2073,2015,58,97.2,1.78,25.9
+2026-10-14,C,Night,Electrode Coating,Team Bravo,2093,2045,48,97.71,1.76,10.9
+2026-10-14,A,Day,Calendering,Team Delta,1847,1813,34,98.16,1.6,8.1
+2026-10-14,B,Swing,Calendering,Team Alpha,2022,1977,45,97.77,1.5,3.8
+2026-10-14,C,Night,Calendering,Team Bravo,2123,2071,52,97.55,1.65,2.1
+2026-10-14,A,Day,Slitting,Team Delta,2144,2119,25,98.83,1.27,38.9
+2026-10-14,B,Swing,Slitting,Team Alpha,1959,1914,45,97.7,1.51,2.0
+2026-10-14,C,Night,Slitting,Team Bravo,2007,1903,104,94.82,1.6,77.2
+2026-10-14,A,Day,Cell Assembly,Team Delta,1925,1883,42,97.82,4.18,45.7
+2026-10-14,B,Swing,Cell Assembly,Team Alpha,1721,1677,44,97.44,4.27,9.0
+2026-10-14,C,Night,Cell Assembly,Team Bravo,1882,1826,56,97.02,4.42,11.9
+2026-10-14,A,Day,Formation,Team Delta,1834,1822,12,99.35,6.35,8.6
+2026-10-14,B,Swing,Formation,Team Alpha,1508,1492,16,98.94,6.18,4.9
+2026-10-14,C,Night,Formation,Team Bravo,1590,1575,15,99.06,5.77,19.4
+2026-10-14,A,Day,Pack,Team Delta,1920,1899,21,98.91,3.37,2.0
+2026-10-14,B,Swing,Pack,Team Alpha,1716,1705,11,99.36,3.46,54.0
+2026-10-14,C,Night,Pack,Team Bravo,1678,1663,15,99.11,3.71,40.9
+2026-10-15,A,Day,Electrode Coating,Team Alpha,1979,1936,43,97.83,1.79,63.7
+2026-10-15,B,Swing,Electrode Coating,Team Bravo,1959,1913,46,97.65,1.96,27.0
+2026-10-15,C,Night,Electrode Coating,Team Charlie,2181,2113,68,96.88,1.86,9.6
+2026-10-15,A,Day,Calendering,Team Alpha,1919,1894,25,98.7,1.68,24.0
+2026-10-15,B,Swing,Calendering,Team Bravo,2242,2203,39,98.26,1.66,12.1
+2026-10-15,C,Night,Calendering,Team Charlie,1910,1855,55,97.12,1.61,0.5
+2026-10-15,A,Day,Slitting,Team Alpha,2104,2074,30,98.57,1.4,10.1
+2026-10-15,B,Swing,Slitting,Team Bravo,2146,2112,34,98.42,1.38,13.9
+2026-10-15,C,Night,Slitting,Team Charlie,1820,1731,89,95.11,1.55,65.1
+2026-10-15,A,Day,Cell Assembly,Team Alpha,1810,1776,34,98.12,4.45,10.0
+2026-10-15,B,Swing,Cell Assembly,Team Bravo,1888,1838,50,97.35,4.59,2.1
+2026-10-15,C,Night,Cell Assembly,Team Charlie,1663,1626,37,97.78,4.11,101.7
+2026-10-15,A,Day,Formation,Team Alpha,1941,1924,17,99.12,5.74,18.1
+2026-10-15,B,Swing,Formation,Team Bravo,1706,1687,19,98.89,6.02,40.6
+2026-10-15,C,Night,Formation,Team Charlie,1744,1723,21,98.8,5.46,2.1
+2026-10-15,A,Day,Pack,Team Alpha,1538,1528,10,99.35,3.5,8.2
+2026-10-15,B,Swing,Pack,Team Bravo,1787,1774,13,99.27,3.65,17.3
+2026-10-15,C,Night,Pack,Team Charlie,1608,1602,6,99.63,3.94,13.6
+2026-10-16,A,Day,Electrode Coating,Team Bravo,2114,2058,56,97.35,1.71,13.5
+2026-10-16,B,Swing,Electrode Coating,Team Charlie,2138,2087,51,97.61,1.85,23.4
+2026-10-16,C,Night,Electrode Coating,Team Delta,1963,1912,51,97.4,1.86,31.6
+2026-10-16,A,Day,Calendering,Team Bravo,2177,2132,45,97.93,1.71,4.7
+2026-10-16,B,Swing,Calendering,Team Charlie,1921,1875,46,97.61,1.45,57.0
+2026-10-16,C,Night,Calendering,Team Delta,2164,2121,43,98.01,1.49,4.9
+2026-10-16,A,Day,Slitting,Team Bravo,2247,2205,42,98.13,1.3,38.2
+2026-10-16,B,Swing,Slitting,Team Charlie,2129,2087,42,98.03,1.34,11.4
+2026-10-16,C,Night,Slitting,Team Delta,2032,1926,106,94.78,1.53,23.7
+2026-10-16,A,Day,Cell Assembly,Team Bravo,1658,1631,27,98.37,3.74,4.0
+2026-10-16,B,Swing,Cell Assembly,Team Charlie,1639,1607,32,98.05,4.18,78.5
+2026-10-16,C,Night,Cell Assembly,Team Delta,1752,1706,46,97.37,4.27,23.3
+2026-10-16,A,Day,Formation,Team Bravo,1591,1580,11,99.31,6.04,52.1
+2026-10-16,B,Swing,Formation,Team Charlie,1751,1733,18,98.97,5.81,58.9
+2026-10-16,C,Night,Formation,Team Delta,1621,1594,27,98.33,6.29,16.4
+2026-10-16,A,Day,Pack,Team Bravo,1723,1706,17,99.01,3.46,9.2
+2026-10-16,B,Swing,Pack,Team Charlie,1793,1780,13,99.27,3.45,0.6
+2026-10-16,C,Night,Pack,Team Delta,1593,1580,13,99.18,3.54,4.6
+2026-10-17,A,Day,Electrode Coating,Team Charlie,1688,1655,33,98.05,1.83,22.4
+2026-10-17,B,Swing,Electrode Coating,Team Delta,1934,1882,52,97.31,1.84,15.1
+2026-10-17,C,Night,Electrode Coating,Team Alpha,1772,1725,47,97.35,1.67,24.9
+2026-10-17,A,Day,Calendering,Team Charlie,1645,1609,36,97.81,1.57,19.7
+2026-10-17,B,Swing,Calendering,Team Delta,1852,1806,46,97.52,1.62,16.0
+2026-10-17,C,Night,Calendering,Team Alpha,1844,1794,50,97.29,1.55,11.2
+2026-10-17,A,Day,Slitting,Team Charlie,1775,1740,35,98.03,1.22,3.0
+2026-10-17,B,Swing,Slitting,Team Delta,1696,1667,29,98.29,1.49,9.3
+2026-10-17,C,Night,Slitting,Team Alpha,1637,1556,81,95.05,1.57,29.4
+2026-10-17,A,Day,Cell Assembly,Team Charlie,1528,1491,37,97.58,3.97,32.0
+2026-10-17,B,Swing,Cell Assembly,Team Delta,1387,1353,34,97.55,4.59,48.6
+2026-10-17,C,Night,Cell Assembly,Team Alpha,1692,1654,38,97.75,4.37,37.2
+2026-10-17,A,Day,Formation,Team Charlie,1249,1238,11,99.12,5.94,13.6
+2026-10-17,B,Swing,Formation,Team Delta,1439,1429,10,99.31,6.54,1.3
+2026-10-17,C,Night,Formation,Team Alpha,1349,1337,12,99.11,6.14,25.6
+2026-10-17,A,Day,Pack,Team Charlie,1193,1184,9,99.25,3.5,14.6
+2026-10-17,B,Swing,Pack,Team Delta,1385,1372,13,99.06,3.36,3.8
+2026-10-17,C,Night,Pack,Team Alpha,1284,1272,12,99.07,3.66,4.5
+2026-10-18,A,Day,Electrode Coating,Team Delta,1678,1635,43,97.44,1.78,10.6
+2026-10-18,B,Swing,Electrode Coating,Team Alpha,1758,1710,48,97.27,1.66,5.0
+2026-10-18,C,Night,Electrode Coating,Team Bravo,2011,1959,52,97.41,1.75,6.1
+2026-10-18,A,Day,Calendering,Team Delta,1704,1663,41,97.59,1.53,15.4
+2026-10-18,B,Swing,Calendering,Team Alpha,1945,1908,37,98.1,1.59,32.5
+2026-10-18,C,Night,Calendering,Team Bravo,1753,1726,27,98.46,1.72,20.6
+2026-10-18,A,Day,Slitting,Team Delta,1640,1615,25,98.48,1.4,12.8
+2026-10-18,B,Swing,Slitting,Team Alpha,1669,1641,28,98.32,1.46,11.3
+2026-10-18,C,Night,Slitting,Team Bravo,1725,1640,85,95.07,1.36,24.4
+2026-10-18,A,Day,Cell Assembly,Team Delta,1597,1567,30,98.12,3.9,5.8
+2026-10-18,B,Swing,Cell Assembly,Team Alpha,1397,1373,24,98.28,4.19,10.1
+2026-10-18,C,Night,Cell Assembly,Team Bravo,1503,1458,45,97.01,4.33,67.4
+2026-10-18,A,Day,Formation,Team Delta,1306,1289,17,98.7,5.83,43.0
+2026-10-18,B,Swing,Formation,Team Alpha,1557,1536,21,98.65,5.96,21.6
+2026-10-18,C,Night,Formation,Team Bravo,1488,1469,19,98.72,6.14,16.1
+2026-10-18,A,Day,Pack,Team Delta,1247,1236,11,99.12,3.58,91.0
+2026-10-18,B,Swing,Pack,Team Alpha,1433,1425,8,99.44,3.47,46.7
+2026-10-18,C,Night,Pack,Team Bravo,1489,1477,12,99.19,3.29,42.9
+2026-10-19,A,Day,Electrode Coating,Team Alpha,2166,2117,49,97.74,1.73,2.3
+2026-10-19,B,Swing,Electrode Coating,Team Bravo,2419,2360,59,97.56,1.99,130.1
+2026-10-19,C,Night,Electrode Coating,Team Charlie,2016,1976,40,98.02,1.71,10.2
+2026-10-19,A,Day,Calendering,Team Alpha,2278,2241,37,98.38,1.58,1.8
+2026-10-19,B,Swing,Calendering,Team Bravo,2227,2184,43,98.07,1.55,116.5
+2026-10-19,C,Night,Calendering,Team Charlie,2019,1976,43,97.87,1.57,8.2
+2026-10-19,A,Day,Slitting,Team Alpha,1915,1887,28,98.54,1.46,1.6
+2026-10-19,B,Swing,Slitting,Team Bravo,1819,1794,25,98.63,1.22,35.5
+2026-10-19,C,Night,Slitting,Team Charlie,1892,1788,104,94.5,1.52,21.9
+2026-10-19,A,Day,Cell Assembly,Team Alpha,2049,2014,35,98.29,4.09,19.3
+2026-10-19,B,Swing,Cell Assembly,Team Bravo,1787,1741,46,97.43,4.31,61.3
+2026-10-19,C,Night,Cell Assembly,Team Charlie,1983,1940,43,97.83,3.9,41.9
+2026-10-19,A,Day,Formation,Team Alpha,1791,1770,21,98.83,5.94,29.9
+2026-10-19,B,Swing,Formation,Team Bravo,1675,1661,14,99.16,6.19,9.4
+2026-10-19,C,Night,Formation,Team Charlie,1914,1893,21,98.9,5.96,59.4
+2026-10-19,A,Day,Pack,Team Alpha,1600,1591,9,99.44,3.35,2.1
+2026-10-19,B,Swing,Pack,Team Bravo,1617,1604,13,99.2,3.39,11.6
+2026-10-19,C,Night,Pack,Team Charlie,1431,1419,12,99.16,3.57,23.9
+2026-10-20,A,Day,Electrode Coating,Team Bravo,2234,2180,54,97.58,1.63,7.0
+2026-10-20,B,Swing,Electrode Coating,Team Charlie,1984,1944,40,97.98,1.72,27.7
+2026-10-20,C,Night,Electrode Coating,Team Delta,2036,1978,58,97.15,1.86,15.3
+2026-10-20,A,Day,Calendering,Team Bravo,2134,2100,34,98.41,1.67,10.9
+2026-10-20,B,Swing,Calendering,Team Charlie,2012,1970,42,97.91,1.63,33.0
+2026-10-20,C,Night,Calendering,Team Delta,2046,1999,47,97.7,1.61,54.6
+2026-10-20,A,Day,Slitting,Team Bravo,1847,1811,36,98.05,1.49,2.6
+2026-10-20,B,Swing,Slitting,Team Charlie,2220,2191,29,98.69,1.51,1.0
+2026-10-20,C,Night,Slitting,Team Delta,2098,2002,96,95.42,1.7,28.1
+2026-10-20,A,Day,Cell Assembly,Team Bravo,1742,1694,48,97.24,4.46,18.5
+2026-10-20,B,Swing,Cell Assembly,Team Charlie,1769,1726,43,97.57,4.09,0.1
+2026-10-20,C,Night,Cell Assembly,Team Delta,1551,1505,46,97.03,4.35,83.4
+2026-10-20,A,Day,Formation,Team Bravo,1798,1784,14,99.22,5.86,51.8
+2026-10-20,B,Swing,Formation,Team Charlie,1627,1610,17,98.96,5.76,78.6
+2026-10-20,C,Night,Formation,Team Delta,1588,1575,13,99.18,5.94,12.5
+2026-10-20,A,Day,Pack,Team Bravo,1658,1645,13,99.22,3.76,1.1
+2026-10-20,B,Swing,Pack,Team Charlie,1595,1579,16,99.0,3.46,1.2
+2026-10-20,C,Night,Pack,Team Delta,1644,1626,18,98.91,3.32,21.5
+2026-10-21,A,Day,Electrode Coating,Team Charlie,2478,2427,51,97.94,1.7,26.4
+2026-10-21,B,Swing,Electrode Coating,Team Delta,2079,2043,36,98.27,1.74,42.6
+2026-10-21,C,Night,Electrode Coating,Team Alpha,1916,1853,63,96.71,1.84,8.0
+2026-10-21,A,Day,Calendering,Team Charlie,2200,2150,50,97.73,1.74,2.7
+2026-10-21,B,Swing,Calendering,Team Delta,1962,1929,33,98.32,1.7,2.3
+2026-10-21,C,Night,Calendering,Team Alpha,2240,2196,44,98.04,1.64,25.3
+2026-10-21,A,Day,Slitting,Team Charlie,1984,1955,29,98.54,1.42,1.9
+2026-10-21,B,Swing,Slitting,Team Delta,2031,2003,28,98.62,1.32,8.8
+2026-10-21,C,Night,Slitting,Team Alpha,1892,1799,93,95.08,1.5,24.8
+2026-10-21,A,Day,Cell Assembly,Team Charlie,1630,1592,38,97.67,4.13,7.0
+2026-10-21,B,Swing,Cell Assembly,Team Delta,1657,1630,27,98.37,4.13,7.1
+2026-10-21,C,Night,Cell Assembly,Team Alpha,1909,1869,40,97.9,4.06,46.5
+2026-10-21,A,Day,Formation,Team Charlie,1630,1618,12,99.26,5.87,6.1
+2026-10-21,B,Swing,Formation,Team Delta,1507,1486,21,98.61,6.19,40.7
+2026-10-21,C,Night,Formation,Team Alpha,1617,1602,15,99.07,6.14,8.6
+2026-10-21,A,Day,Pack,Team Charlie,1362,1354,8,99.41,3.62,6.9
+2026-10-21,B,Swing,Pack,Team Delta,1710,1691,19,98.89,3.29,4.4
+2026-10-21,C,Night,Pack,Team Alpha,1587,1574,13,99.18,3.23,47.6
+2026-10-22,A,Day,Electrode Coating,Team Delta,2366,2316,50,97.89,1.66,5.8
+2026-10-22,B,Swing,Electrode Coating,Team Alpha,2501,2435,66,97.36,1.6,10.2
+2026-10-22,C,Night,Electrode Coating,Team Bravo,2241,2183,58,97.41,1.8,32.4
+2026-10-22,A,Day,Calendering,Team Delta,2332,2292,40,98.28,1.59,21.3
+2026-10-22,B,Swing,Calendering,Team Alpha,2344,2306,38,98.38,1.54,11.2
+2026-10-22,C,Night,Calendering,Team Bravo,1975,1936,39,98.03,1.58,14.0
+2026-10-22,A,Day,Slitting,Team Delta,1923,1899,24,98.75,1.48,8.0
+2026-10-22,B,Swing,Slitting,Team Alpha,1733,1703,30,98.27,1.47,8.1
+2026-10-22,C,Night,Slitting,Team Bravo,1951,1854,97,95.03,1.58,13.3
+2026-10-22,A,Day,Cell Assembly,Team Delta,1806,1767,39,97.84,4.23,4.5
+2026-10-22,B,Swing,Cell Assembly,Team Alpha,1922,1878,44,97.71,4.36,57.9
+2026-10-22,C,Night,Cell Assembly,Team Bravo,1902,1851,51,97.32,4.36,39.2
+2026-10-22,A,Day,Formation,Team Delta,1768,1746,22,98.76,5.92,3.0
+2026-10-22,B,Swing,Formation,Team Alpha,1719,1704,15,99.13,5.6,68.4
+2026-10-22,C,Night,Formation,Team Bravo,1776,1756,20,98.87,6.12,28.9
+2026-10-22,A,Day,Pack,Team Delta,1861,1850,11,99.41,3.27,0.7
+2026-10-22,B,Swing,Pack,Team Alpha,1763,1750,13,99.26,3.48,0.4
+2026-10-22,C,Night,Pack,Team Bravo,1687,1675,12,99.29,3.43,5.0
+2026-10-23,A,Day,Electrode Coating,Team Alpha,2236,2191,45,97.99,1.73,13.3
+2026-10-23,B,Swing,Electrode Coating,Team Bravo,1993,1936,57,97.14,1.77,18.9
+2026-10-23,C,Night,Electrode Coating,Team Charlie,2271,2204,67,97.05,1.75,6.1
+2026-10-23,A,Day,Calendering,Team Alpha,2132,2087,45,97.89,1.61,33.3
+2026-10-23,B,Swing,Calendering,Team Bravo,2056,2014,42,97.96,1.68,6.8
+2026-10-23,C,Night,Calendering,Team Charlie,2258,2207,51,97.74,1.71,8.4
+2026-10-23,A,Day,Slitting,Team Alpha,1806,1777,29,98.39,1.34,32.9
+2026-10-23,B,Swing,Slitting,Team Bravo,1685,1649,36,97.86,1.33,65.9
+2026-10-23,C,Night,Slitting,Team Charlie,1711,1607,104,93.92,1.53,27.3
+2026-10-23,A,Day,Cell Assembly,Team Alpha,1774,1739,35,98.03,4.2,7.3
+2026-10-23,B,Swing,Cell Assembly,Team Bravo,1967,1909,58,97.05,3.97,71.7
+2026-10-23,C,Night,Cell Assembly,Team Charlie,1746,1707,39,97.77,4.22,11.0
+2026-10-23,A,Day,Formation,Team Alpha,1724,1712,12,99.3,6.45,13.0
+2026-10-23,B,Swing,Formation,Team Bravo,1734,1714,20,98.85,5.78,28.5
+2026-10-23,C,Night,Formation,Team Charlie,1682,1660,22,98.69,6.17,37.3
+2026-10-23,A,Day,Pack,Team Alpha,1446,1440,6,99.59,3.52,29.5
+2026-10-23,B,Swing,Pack,Team Bravo,1624,1619,5,99.69,3.61,3.1
+2026-10-23,C,Night,Pack,Team Charlie,1604,1589,15,99.06,3.63,4.3
+2026-10-24,A,Day,Electrode Coating,Team Bravo,1443,1416,27,98.13,1.77,36.4
+2026-10-24,B,Swing,Electrode Coating,Team Charlie,1904,1852,52,97.27,1.68,21.8
+2026-10-24,C,Night,Electrode Coating,Team Delta,1991,1929,62,96.89,1.86,1.8
+2026-10-24,A,Day,Calendering,Team Bravo,1956,1921,35,98.21,1.55,19.2
+2026-10-24,B,Swing,Calendering,Team Charlie,1953,1913,40,97.95,1.61,9.4
+2026-10-24,C,Night,Calendering,Team Delta,1885,1842,43,97.72,1.7,118.3
+2026-10-24,A,Day,Slitting,Team Bravo,1807,1783,24,98.67,1.5,30.9
+2026-10-24,B,Swing,Slitting,Team Charlie,1593,1581,12,99.25,1.25,7.1
+2026-10-24,C,Night,Slitting,Team Delta,1967,1869,98,95.02,1.46,21.8
+2026-10-24,A,Day,Cell Assembly,Team Bravo,1563,1532,31,98.02,4.29,313.6
+2026-10-24,B,Swing,Cell Assembly,Team Charlie,1583,1540,43,97.28,4.23,33.8
+2026-10-24,C,Night,Cell Assembly,Team Delta,1338,1311,27,97.98,4.52,49.1
+2026-10-24,A,Day,Formation,Team Bravo,1404,1393,11,99.22,6.23,23.7
+2026-10-24,B,Swing,Formation,Team Charlie,1414,1391,23,98.37,6.11,4.7
+2026-10-24,C,Night,Formation,Team Delta,1393,1384,9,99.35,5.97,62.7
+2026-10-24,A,Day,Pack,Team Bravo,1349,1339,10,99.26,3.63,4.1
+2026-10-24,B,Swing,Pack,Team Charlie,1347,1342,5,99.63,3.3,17.4
+2026-10-24,C,Night,Pack,Team Delta,1417,1403,14,99.01,3.15,20.9
+2026-10-25,A,Day,Electrode Coating,Team Charlie,1506,1460,46,96.95,1.84,10.6
+2026-10-25,B,Swing,Electrode Coating,Team Delta,1698,1655,43,97.47,1.88,11.4
+2026-10-25,C,Night,Electrode Coating,Team Alpha,1866,1814,52,97.21,1.93,54.9
+2026-10-25,A,Day,Calendering,Team Charlie,1767,1733,34,98.08,1.52,6.4
+2026-10-25,B,Swing,Calendering,Team Delta,1762,1721,41,97.67,1.56,24.1
+2026-10-25,C,Night,Calendering,Team Alpha,1661,1626,35,97.89,1.77,7.7
+2026-10-25,A,Day,Slitting,Team Charlie,1806,1770,36,98.01,1.29,28.6
+2026-10-25,B,Swing,Slitting,Team Delta,1670,1643,27,98.38,1.32,12.8
+2026-10-25,C,Night,Slitting,Team Alpha,1699,1614,85,95.0,1.48,27.9
+2026-10-25,A,Day,Cell Assembly,Team Charlie,1695,1665,30,98.23,4.48,9.4
+2026-10-25,B,Swing,Cell Assembly,Team Delta,1688,1659,29,98.28,4.4,32.1
+2026-10-25,C,Night,Cell Assembly,Team Alpha,1507,1462,45,97.01,3.93,1.9
+2026-10-25,A,Day,Formation,Team Charlie,1410,1389,21,98.51,6.11,12.8
+2026-10-25,B,Swing,Formation,Team Delta,1635,1622,13,99.2,6.02,2.7
+2026-10-25,C,Night,Formation,Team Alpha,1468,1453,15,98.98,6.11,2.4
+2026-10-25,A,Day,Pack,Team Charlie,1064,1057,7,99.34,3.42,41.2
+2026-10-25,B,Swing,Pack,Team Delta,1371,1354,17,98.76,3.52,151.6
+2026-10-25,C,Night,Pack,Team Alpha,1084,1080,4,99.63,3.21,10.2
+2026-10-26,A,Day,Electrode Coating,Team Delta,2164,2115,49,97.74,1.76,0.6
+2026-10-26,B,Swing,Electrode Coating,Team Alpha,2072,2020,52,97.49,1.84,1.3
+2026-10-26,C,Night,Electrode Coating,Team Bravo,2510,2433,77,96.93,1.67,2.2
+2026-10-26,A,Day,Calendering,Team Delta,1976,1930,46,97.67,1.5,7.2
+2026-10-26,B,Swing,Calendering,Team Alpha,2249,2207,42,98.13,1.7,2.6
+2026-10-26,C,Night,Calendering,Team Bravo,1947,1896,51,97.38,1.67,67.7
+2026-10-26,A,Day,Slitting,Team Delta,1881,1845,36,98.09,1.38,11.1
+2026-10-26,B,Swing,Slitting,Team Alpha,1727,1695,32,98.15,1.29,172.1
+2026-10-26,C,Night,Slitting,Team Bravo,2172,2061,111,94.89,1.48,15.1
+2026-10-26,A,Day,Cell Assembly,Team Delta,1878,1838,40,97.87,4.37,22.2
+2026-10-26,B,Swing,Cell Assembly,Team Alpha,1789,1749,40,97.76,4.03,70.8
+2026-10-26,C,Night,Cell Assembly,Team Bravo,1682,1649,33,98.04,4.1,5.5
+2026-10-26,A,Day,Formation,Team Delta,1770,1753,17,99.04,6.29,25.5
+2026-10-26,B,Swing,Formation,Team Alpha,1711,1693,18,98.95,6.07,4.3
+2026-10-26,C,Night,Formation,Team Bravo,1715,1697,18,98.95,6.5,14.2
+2026-10-26,A,Day,Pack,Team Delta,1812,1800,12,99.34,3.58,28.5
+2026-10-26,B,Swing,Pack,Team Alpha,1626,1611,15,99.08,3.41,148.1
+2026-10-26,C,Night,Pack,Team Bravo,1541,1527,14,99.09,3.68,41.0
+2026-10-27,A,Day,Electrode Coating,Team Alpha,2354,2305,49,97.92,1.75,24.4
+2026-10-27,B,Swing,Electrode Coating,Team Bravo,2581,2518,63,97.56,1.7,10.5
+2026-10-27,C,Night,Electrode Coating,Team Charlie,2122,2055,67,96.84,1.8,15.5
+2026-10-27,A,Day,Calendering,Team Alpha,2015,1978,37,98.16,1.57,33.0
+2026-10-27,B,Swing,Calendering,Team Bravo,1906,1866,40,97.9,1.57,32.0
+2026-10-27,C,Night,Calendering,Team Charlie,2220,2174,46,97.93,1.59,5.3
+2026-10-27,A,Day,Slitting,Team Alpha,1962,1937,25,98.73,1.39,54.6
+2026-10-27,B,Swing,Slitting,Team Bravo,1851,1824,27,98.54,1.31,0.7
+2026-10-27,C,Night,Slitting,Team Charlie,2226,2113,113,94.92,1.41,61.4
+2026-10-27,A,Day,Cell Assembly,Team Alpha,1775,1739,36,97.97,3.93,2.9
+2026-10-27,B,Swing,Cell Assembly,Team Bravo,1910,1863,47,97.54,4.2,14.2
+2026-10-27,C,Night,Cell Assembly,Team Charlie,1951,1898,53,97.28,4.01,9.5
+2026-10-27,A,Day,Formation,Team Alpha,1682,1667,15,99.11,5.95,1.6
+2026-10-27,B,Swing,Formation,Team Bravo,1799,1776,23,98.72,6.06,62.3
+2026-10-27,C,Night,Formation,Team Charlie,1507,1492,15,99.0,5.85,60.7
+2026-10-27,A,Day,Pack,Team Alpha,1529,1514,15,99.02,3.36,13.5
+2026-10-27,B,Swing,Pack,Team Bravo,1547,1536,11,99.29,3.55,12.4
+2026-10-27,C,Night,Pack,Team Charlie,1501,1491,10,99.33,3.5,22.3
+2026-10-28,A,Day,Electrode Coating,Team Bravo,2019,1978,41,97.97,1.76,6.8
+2026-10-28,B,Swing,Electrode Coating,Team Charlie,2083,2044,39,98.13,1.61,2.6
+2026-10-28,C,Night,Electrode Coating,Team Delta,2154,2084,70,96.75,1.82,4.6
+2026-10-28,A,Day,Calendering,Team Bravo,2118,2083,35,98.35,1.67,25.4
+2026-10-28,B,Swing,Calendering,Team Charlie,1841,1800,41,97.77,1.68,33.0
+2026-10-28,C,Night,Calendering,Team Delta,1957,1904,53,97.29,1.67,15.0
+2026-10-28,A,Day,Slitting,Team Bravo,1755,1719,36,97.95,1.33,4.2
+2026-10-28,B,Swing,Slitting,Team Charlie,1966,1940,26,98.68,1.45,1.6
+2026-10-28,C,Night,Slitting,Team Delta,1878,1770,108,94.25,1.51,25.0
+2026-10-28,A,Day,Cell Assembly,Team Bravo,1743,1698,45,97.42,4.41,93.8
+2026-10-28,B,Swing,Cell Assembly,Team Charlie,1980,1939,41,97.93,4.47,29.4
+2026-10-28,C,Night,Cell Assembly,Team Delta,1818,1776,42,97.69,4.57,135.4
+2026-10-28,A,Day,Formation,Team Bravo,1558,1548,10,99.36,6.05,15.6
+2026-10-28,B,Swing,Formation,Team Charlie,1805,1785,20,98.89,5.92,38.7
+2026-10-28,C,Night,Formation,Team Delta,1569,1563,6,99.62,6.11,59.5
+2026-10-28,A,Day,Pack,Team Bravo,1688,1677,11,99.35,3.46,37.1
+2026-10-28,B,Swing,Pack,Team Charlie,1833,1822,11,99.4,3.5,9.3
+2026-10-28,C,Night,Pack,Team Delta,1464,1451,13,99.11,3.78,0.3
+2026-10-29,A,Day,Electrode Coating,Team Charlie,2129,2099,30,98.59,1.75,75.9
+2026-10-29,B,Swing,Electrode Coating,Team Delta,2240,2193,47,97.9,1.66,58.3
+2026-10-29,C,Night,Electrode Coating,Team Alpha,2614,2547,67,97.44,1.84,25.7
+2026-10-29,A,Day,Calendering,Team Charlie,1962,1928,34,98.27,1.56,19.8
+2026-10-29,B,Swing,Calendering,Team Delta,2076,2034,42,97.98,1.57,4.2
+2026-10-29,C,Night,Calendering,Team Alpha,1748,1711,37,97.88,1.5,2.4
+2026-10-29,A,Day,Slitting,Team Charlie,2107,2070,37,98.24,1.44,34.9
+2026-10-29,B,Swing,Slitting,Team Delta,2091,2056,35,98.33,1.41,18.9
+2026-10-29,C,Night,Slitting,Team Alpha,1995,1881,114,94.29,1.48,58.9
+2026-10-29,A,Day,Cell Assembly,Team Charlie,2022,1981,41,97.97,4.22,15.9
+2026-10-29,B,Swing,Cell Assembly,Team Delta,2080,2029,51,97.55,4.33,10.8
+2026-10-29,C,Night,Cell Assembly,Team Alpha,1407,1374,33,97.65,4.24,4.0
+2026-10-29,A,Day,Formation,Team Charlie,1771,1749,22,98.76,6.0,33.2
+2026-10-29,B,Swing,Formation,Team Delta,1546,1535,11,99.29,5.61,75.8
+2026-10-29,C,Night,Formation,Team Alpha,1733,1712,21,98.79,6.22,6.7
+2026-10-29,A,Day,Pack,Team Charlie,1758,1745,13,99.26,3.49,0.3
+2026-10-29,B,Swing,Pack,Team Delta,1722,1707,15,99.13,3.61,6.2
+2026-10-29,C,Night,Pack,Team Alpha,1529,1521,8,99.48,3.57,5.2
+2026-10-30,A,Day,Electrode Coating,Team Delta,2401,2354,47,98.04,1.73,108.6
+2026-10-30,B,Swing,Electrode Coating,Team Alpha,2309,2262,47,97.96,2.02,52.4
+2026-10-30,C,Night,Electrode Coating,Team Bravo,2447,2379,68,97.22,1.85,16.8
+2026-10-30,A,Day,Calendering,Team Delta,2084,2036,48,97.7,1.64,0.1
+2026-10-30,B,Swing,Calendering,Team Alpha,2073,2040,33,98.41,1.7,10.3
+2026-10-30,C,Night,Calendering,Team Bravo,1849,1804,45,97.57,1.83,2.5
+2026-10-30,A,Day,Slitting,Team Delta,1698,1678,20,98.82,1.46,24.1
+2026-10-30,B,Swing,Slitting,Team Alpha,2115,2094,21,99.01,1.45,14.4
+2026-10-30,C,Night,Slitting,Team Bravo,1506,1428,78,94.82,1.5,22.8
+2026-10-30,A,Day,Cell Assembly,Team Delta,1768,1730,38,97.85,4.25,25.5
+2026-10-30,B,Swing,Cell Assembly,Team Alpha,1706,1669,37,97.83,4.6,44.0
+2026-10-30,C,Night,Cell Assembly,Team Bravo,1537,1504,33,97.85,3.82,4.0
+2026-10-30,A,Day,Formation,Team Delta,1517,1503,14,99.08,6.12,88.4
+2026-10-30,B,Swing,Formation,Team Alpha,1495,1474,21,98.6,5.49,5.9
+2026-10-30,C,Night,Formation,Team Bravo,1554,1546,8,99.49,5.87,20.9
+2026-10-30,A,Day,Pack,Team Delta,1583,1571,12,99.24,3.25,7.7
+2026-10-30,B,Swing,Pack,Team Alpha,1420,1411,9,99.37,3.39,39.8
+2026-10-30,C,Night,Pack,Team Bravo,1669,1656,13,99.22,3.38,18.8
+2026-10-31,A,Day,Electrode Coating,Team Alpha,1822,1782,40,97.8,1.75,17.7
+2026-10-31,B,Swing,Electrode Coating,Team Bravo,1892,1852,40,97.89,1.63,15.7
+2026-10-31,C,Night,Electrode Coating,Team Charlie,1904,1869,35,98.16,1.86,30.5
+2026-10-31,A,Day,Calendering,Team Alpha,2078,2032,46,97.79,1.62,12.4
+2026-10-31,B,Swing,Calendering,Team Bravo,1825,1790,35,98.08,1.55,0.0
+2026-10-31,C,Night,Calendering,Team Charlie,1595,1557,38,97.62,1.62,7.9
+2026-10-31,A,Day,Slitting,Team Alpha,1532,1520,12,99.22,1.38,15.2
+2026-10-31,B,Swing,Slitting,Team Bravo,1476,1455,21,98.58,1.42,1.2
+2026-10-31,C,Night,Slitting,Team Charlie,1818,1707,111,93.89,1.57,14.8
+2026-10-31,A,Day,Cell Assembly,Team Alpha,1552,1518,34,97.81,4.19,12.2
+2026-10-31,B,Swing,Cell Assembly,Team Bravo,1564,1526,38,97.57,4.18,26.7
+2026-10-31,C,Night,Cell Assembly,Team Charlie,1655,1616,39,97.64,3.62,26.3
+2026-10-31,A,Day,Formation,Team Alpha,1520,1505,15,99.01,6.32,31.0
+2026-10-31,B,Swing,Formation,Team Bravo,1590,1578,12,99.25,6.33,75.8
+2026-10-31,C,Night,Formation,Team Charlie,1442,1425,17,98.82,5.69,18.3
+2026-10-31,A,Day,Pack,Team Alpha,1446,1434,12,99.17,3.55,20.3
+2026-10-31,B,Swing,Pack,Team Bravo,1291,1283,8,99.38,3.78,28.6
+2026-10-31,C,Night,Pack,Team Charlie,1249,1241,8,99.36,3.66,13.0
+2026-11-01,A,Day,Electrode Coating,Team Bravo,1617,1587,30,98.14,1.87,4.1
+2026-11-01,B,Swing,Electrode Coating,Team Charlie,2005,1951,54,97.31,1.7,16.2
+2026-11-01,C,Night,Electrode Coating,Team Delta,1826,1786,40,97.81,1.66,18.3
+2026-11-01,A,Day,Calendering,Team Bravo,1553,1529,24,98.45,1.52,4.5
+2026-11-01,B,Swing,Calendering,Team Charlie,2090,2053,37,98.23,1.57,43.0
+2026-11-01,C,Night,Calendering,Team Delta,1928,1891,37,98.08,1.6,37.6
+2026-11-01,A,Day,Slitting,Team Bravo,1399,1373,26,98.14,1.43,7.3
+2026-11-01,B,Swing,Slitting,Team Charlie,1801,1772,29,98.39,1.41,0.5
+2026-11-01,C,Night,Slitting,Team Delta,1753,1649,104,94.07,1.52,48.5
+2026-11-01,A,Day,Cell Assembly,Team Bravo,1416,1381,35,97.53,3.93,43.8
+2026-11-01,B,Swing,Cell Assembly,Team Charlie,1486,1442,44,97.04,4.84,23.5
+2026-11-01,C,Night,Cell Assembly,Team Delta,1812,1781,31,98.29,3.97,13.2
+2026-11-01,A,Day,Formation,Team Bravo,1289,1269,20,98.45,5.82,24.0
+2026-11-01,B,Swing,Formation,Team Charlie,1312,1302,10,99.24,5.45,11.9
+2026-11-01,C,Night,Formation,Team Delta,1541,1527,14,99.09,6.06,53.3
+2026-11-01,A,Day,Pack,Team Bravo,1408,1398,10,99.29,3.38,28.1
+2026-11-01,B,Swing,Pack,Team Charlie,1390,1383,7,99.5,3.48,40.1
+2026-11-01,C,Night,Pack,Team Delta,1255,1251,4,99.68,3.42,5.9
+2026-11-02,A,Day,Electrode Coating,Team Charlie,2063,2014,49,97.62,1.9,150.5
+2026-11-02,B,Swing,Electrode Coating,Team Delta,2258,2206,52,97.7,1.69,92.9
+2026-11-02,C,Night,Electrode Coating,Team Alpha,2127,2064,63,97.04,1.84,37.3
+2026-11-02,A,Day,Calendering,Team Charlie,2274,2233,41,98.2,1.56,15.9
+2026-11-02,B,Swing,Calendering,Team Delta,1893,1856,37,98.05,1.47,33.4
+2026-11-02,C,Night,Calendering,Team Alpha,2127,2074,53,97.51,1.76,8.8
+2026-11-02,A,Day,Slitting,Team Charlie,1738,1719,19,98.91,1.42,49.9
+2026-11-02,B,Swing,Slitting,Team Delta,2031,1996,35,98.28,1.48,1.0
+2026-11-02,C,Night,Slitting,Team Alpha,1624,1587,37,97.72,1.4,4.3
+2026-11-02,A,Day,Cell Assembly,Team Charlie,1945,1897,48,97.53,4.32,24.9
+2026-11-02,B,Swing,Cell Assembly,Team Delta,1791,1752,39,97.82,3.9,162.0
+2026-11-02,C,Night,Cell Assembly,Team Alpha,1759,1710,49,97.21,4.49,117.6
+2026-11-02,A,Day,Formation,Team Charlie,1619,1603,16,99.01,5.88,1.2
+2026-11-02,B,Swing,Formation,Team Delta,1776,1759,17,99.04,6.25,40.6
+2026-11-02,C,Night,Formation,Team Alpha,1590,1573,17,98.93,5.93,19.9
+2026-11-02,A,Day,Pack,Team Charlie,1532,1519,13,99.15,3.42,37.1
+2026-11-02,B,Swing,Pack,Team Delta,1471,1457,14,99.05,3.35,16.1
+2026-11-02,C,Night,Pack,Team Alpha,1706,1692,14,99.18,3.7,5.7
+2026-11-03,A,Day,Electrode Coating,Team Delta,2346,2287,59,97.49,1.85,44.6
+2026-11-03,B,Swing,Electrode Coating,Team Alpha,1957,1913,44,97.75,1.88,37.7
+2026-11-03,C,Night,Electrode Coating,Team Bravo,2060,2015,45,97.82,1.64,9.0
+2026-11-03,A,Day,Calendering,Team Delta,2030,1983,47,97.68,1.68,4.6
+2026-11-03,B,Swing,Calendering,Team Alpha,2107,2064,43,97.96,1.59,23.8
+2026-11-03,C,Night,Calendering,Team Bravo,2206,2155,51,97.69,1.62,9.0
+2026-11-03,A,Day,Slitting,Team Delta,1927,1896,31,98.39,1.35,43.6
+2026-11-03,B,Swing,Slitting,Team Alpha,2088,2064,24,98.85,1.35,35.2
+2026-11-03,C,Night,Slitting,Team Bravo,1829,1798,31,98.31,1.38,6.3
+2026-11-03,A,Day,Cell Assembly,Team Delta,1905,1866,39,97.95,4.45,27.2
+2026-11-03,B,Swing,Cell Assembly,Team Alpha,1948,1899,49,97.48,3.97,73.7
+2026-11-03,C,Night,Cell Assembly,Team Bravo,1683,1653,30,98.22,4.07,36.7
+2026-11-03,A,Day,Formation,Team Delta,1727,1716,11,99.36,5.76,18.9
+2026-11-03,B,Swing,Formation,Team Alpha,1588,1571,17,98.93,6.08,16.4
+2026-11-03,C,Night,Formation,Team Bravo,1881,1862,19,98.99,6.14,28.4
+2026-11-03,A,Day,Pack,Team Delta,1637,1629,8,99.51,3.48,137.5
+2026-11-03,B,Swing,Pack,Team Alpha,1430,1417,13,99.09,3.79,39.9
+2026-11-03,C,Night,Pack,Team Bravo,1476,1465,11,99.25,3.8,7.5
+2026-11-04,A,Day,Electrode Coating,Team Alpha,1996,1944,52,97.39,1.78,2.4
+2026-11-04,B,Swing,Electrode Coating,Team Bravo,2155,2106,49,97.73,1.74,5.9
+2026-11-04,C,Night,Electrode Coating,Team Charlie,2103,2052,51,97.57,1.84,13.2
+2026-11-04,A,Day,Calendering,Team Alpha,2275,2229,46,97.98,1.61,9.3
+2026-11-04,B,Swing,Calendering,Team Bravo,2116,2070,46,97.83,1.52,4.1
+2026-11-04,C,Night,Calendering,Team Charlie,2073,2032,41,98.02,1.57,2.8
+2026-11-04,A,Day,Slitting,Team Alpha,1847,1822,25,98.65,1.44,1.0
+2026-11-04,B,Swing,Slitting,Team Bravo,2029,1996,33,98.37,1.29,23.2
+2026-11-04,C,Night,Slitting,Team Charlie,2278,2247,31,98.64,1.32,1.8
+2026-11-04,A,Day,Cell Assembly,Team Alpha,1983,1941,42,97.88,4.31,134.5
+2026-11-04,B,Swing,Cell Assembly,Team Bravo,1897,1847,50,97.36,4.02,18.3
+2026-11-04,C,Night,Cell Assembly,Team Charlie,1843,1783,60,96.74,4.17,26.9
+2026-11-04,A,Day,Formation,Team Alpha,1890,1876,14,99.26,6.13,15.7
+2026-11-04,B,Swing,Formation,Team Bravo,1792,1779,13,99.27,5.63,20.4
+2026-11-04,C,Night,Formation,Team Charlie,1827,1805,22,98.8,5.56,28.4
+2026-11-04,A,Day,Pack,Team Alpha,1734,1718,16,99.08,3.58,16.3
+2026-11-04,B,Swing,Pack,Team Bravo,1826,1806,20,98.9,3.65,13.8
+2026-11-04,C,Night,Pack,Team Charlie,1776,1762,14,99.21,3.56,6.6
+2026-11-05,A,Day,Electrode Coating,Team Bravo,2153,2110,43,98.0,1.87,13.6
+2026-11-05,B,Swing,Electrode Coating,Team Charlie,2079,2031,48,97.69,1.76,96.8
+2026-11-05,C,Night,Electrode Coating,Team Delta,2549,2465,84,96.7,1.8,27.7
+2026-11-05,A,Day,Calendering,Team Bravo,2119,2084,35,98.35,1.66,24.3
+2026-11-05,B,Swing,Calendering,Team Charlie,2130,2074,56,97.37,1.56,21.7
+2026-11-05,C,Night,Calendering,Team Delta,2294,2239,55,97.6,1.63,9.0
+2026-11-05,A,Day,Slitting,Team Bravo,1664,1636,28,98.32,1.18,34.8
+2026-11-05,B,Swing,Slitting,Team Charlie,1790,1755,35,98.04,1.32,21.6
+2026-11-05,C,Night,Slitting,Team Delta,1824,1790,34,98.14,1.31,3.2
+2026-11-05,A,Day,Cell Assembly,Team Bravo,1716,1683,33,98.08,4.34,62.3
+2026-11-05,B,Swing,Cell Assembly,Team Charlie,1879,1833,46,97.55,4.1,33.6
+2026-11-05,C,Night,Cell Assembly,Team Delta,1795,1739,56,96.88,4.23,60.8
+2026-11-05,A,Day,Formation,Team Bravo,1478,1464,14,99.05,6.31,58.6
+2026-11-05,B,Swing,Formation,Team Charlie,1466,1448,18,98.77,6.02,11.2
+2026-11-05,C,Night,Formation,Team Delta,1853,1835,18,99.03,6.01,62.9
+2026-11-05,A,Day,Pack,Team Bravo,1554,1544,10,99.36,3.37,13.4
+2026-11-05,B,Swing,Pack,Team Charlie,1465,1459,6,99.59,3.34,21.4
+2026-11-05,C,Night,Pack,Team Delta,1690,1678,12,99.29,3.59,2.0
+2026-11-06,A,Day,Electrode Coating,Team Charlie,2008,1960,48,97.61,1.72,53.5
+2026-11-06,B,Swing,Electrode Coating,Team Delta,2075,2030,45,97.83,1.76,6.6
+2026-11-06,C,Night,Electrode Coating,Team Alpha,2235,2172,63,97.18,1.92,5.9
+2026-11-06,A,Day,Calendering,Team Charlie,2209,2155,54,97.56,1.51,0.9
+2026-11-06,B,Swing,Calendering,Team Delta,2221,2168,53,97.61,1.37,12.4
+2026-11-06,C,Night,Calendering,Team Alpha,2039,2001,38,98.14,1.56,55.0
+2026-11-06,A,Day,Slitting,Team Charlie,1957,1936,21,98.93,1.38,8.6
+2026-11-06,B,Swing,Slitting,Team Delta,2022,1997,25,98.76,1.56,14.3
+2026-11-06,C,Night,Slitting,Team Alpha,2142,2116,26,98.79,1.34,1.3
+2026-11-06,A,Day,Cell Assembly,Team Charlie,1746,1699,47,97.31,4.28,31.3
+2026-11-06,B,Swing,Cell Assembly,Team Delta,1938,1896,42,97.83,4.35,203.5
+2026-11-06,C,Night,Cell Assembly,Team Alpha,1857,1814,43,97.68,4.35,61.2
+2026-11-06,A,Day,Formation,Team Charlie,2009,1995,14,99.3,5.93,14.7
+2026-11-06,B,Swing,Formation,Team Delta,1710,1699,11,99.36,6.25,16.5
+2026-11-06,C,Night,Formation,Team Alpha,1706,1687,19,98.89,6.03,38.5
+2026-11-06,A,Day,Pack,Team Charlie,1709,1695,14,99.18,3.46,7.9
+2026-11-06,B,Swing,Pack,Team Delta,1792,1776,16,99.11,3.79,3.0
+2026-11-06,C,Night,Pack,Team Alpha,1582,1572,10,99.37,3.47,29.7
+2026-11-07,A,Day,Electrode Coating,Team Delta,1723,1690,33,98.08,1.86,7.1
+2026-11-07,B,Swing,Electrode Coating,Team Alpha,1835,1785,50,97.28,1.86,46.0
+2026-11-07,C,Night,Electrode Coating,Team Bravo,1801,1756,45,97.5,1.72,7.7
+2026-11-07,A,Day,Calendering,Team Delta,1946,1916,30,98.46,1.69,13.0
+2026-11-07,B,Swing,Calendering,Team Alpha,1708,1675,33,98.07,1.71,33.5
+2026-11-07,C,Night,Calendering,Team Bravo,1787,1758,29,98.38,1.5,48.5
+2026-11-07,A,Day,Slitting,Team Delta,1729,1702,27,98.44,1.48,21.0
+2026-11-07,B,Swing,Slitting,Team Alpha,1941,1906,35,98.2,1.41,4.2
+2026-11-07,C,Night,Slitting,Team Bravo,1582,1545,37,97.66,1.43,1.9
+2026-11-07,A,Day,Cell Assembly,Team Delta,1491,1463,28,98.12,4.52,2.2
+2026-11-07,B,Swing,Cell Assembly,Team Alpha,1621,1580,41,97.47,4.11,21.3
+2026-11-07,C,Night,Cell Assembly,Team Bravo,1479,1445,34,97.7,4.12,18.5
+2026-11-07,A,Day,Formation,Team Delta,1619,1603,16,99.01,6.27,24.0
+2026-11-07,B,Swing,Formation,Team Alpha,1430,1421,9,99.37,6.24,18.3
+2026-11-07,C,Night,Formation,Team Bravo,1474,1457,17,98.85,6.16,88.5
+2026-11-07,A,Day,Pack,Team Delta,1281,1275,6,99.53,3.51,1.2
+2026-11-07,B,Swing,Pack,Team Alpha,1192,1180,12,98.99,3.43,54.9
+2026-11-07,C,Night,Pack,Team Bravo,1404,1392,12,99.15,3.44,9.0
+2026-11-08,A,Day,Electrode Coating,Team Alpha,1885,1854,31,98.36,1.67,3.3
+2026-11-08,B,Swing,Electrode Coating,Team Bravo,1889,1848,41,97.83,1.69,14.9
+2026-11-08,C,Night,Electrode Coating,Team Charlie,1640,1594,46,97.2,1.78,3.0
+2026-11-08,A,Day,Calendering,Team Alpha,1902,1862,40,97.9,1.48,10.4
+2026-11-08,B,Swing,Calendering,Team Bravo,1745,1720,25,98.57,1.59,14.1
+2026-11-08,C,Night,Calendering,Team Charlie,1750,1716,34,98.06,1.7,4.2
+2026-11-08,A,Day,Slitting,Team Alpha,1641,1618,23,98.6,1.33,37.7
+2026-11-08,B,Swing,Slitting,Team Bravo,1832,1799,33,98.2,1.42,5.7
+2026-11-08,C,Night,Slitting,Team Charlie,1940,1898,42,97.84,1.34,13.4
+2026-11-08,A,Day,Cell Assembly,Team Alpha,1585,1544,41,97.41,4.16,6.4
+2026-11-08,B,Swing,Cell Assembly,Team Bravo,1492,1446,46,96.92,4.08,11.9
+2026-11-08,C,Night,Cell Assembly,Team Charlie,1594,1557,37,97.68,4.1,3.1
+2026-11-08,A,Day,Formation,Team Alpha,1483,1467,16,98.92,6.12,189.9
+2026-11-08,B,Swing,Formation,Team Bravo,1578,1568,10,99.37,5.96,0.8
+2026-11-08,C,Night,Formation,Team Charlie,1522,1507,15,99.01,6.27,34.1
+2026-11-08,A,Day,Pack,Team Alpha,1396,1390,6,99.57,3.73,9.4
+2026-11-08,B,Swing,Pack,Team Bravo,1471,1458,13,99.12,3.6,6.2
+2026-11-08,C,Night,Pack,Team Charlie,1502,1490,12,99.2,3.54,5.1
+2026-11-09,A,Day,Electrode Coating,Team Bravo,2269,2208,61,97.31,1.56,44.2
+2026-11-09,B,Swing,Electrode Coating,Team Charlie,2288,2233,55,97.6,1.74,7.7
+2026-11-09,C,Night,Electrode Coating,Team Delta,1883,1827,56,97.03,1.69,10.2
+2026-11-09,A,Day,Calendering,Team Bravo,1830,1799,31,98.31,1.67,3.0
+2026-11-09,B,Swing,Calendering,Team Charlie,1869,1826,43,97.7,1.61,40.2
+2026-11-09,C,Night,Calendering,Team Delta,2281,2227,54,97.63,1.51,5.6
+2026-11-09,A,Day,Slitting,Team Bravo,1827,1800,27,98.52,1.41,19.9
+2026-11-09,B,Swing,Slitting,Team Charlie,1894,1866,28,98.52,1.33,31.4
+2026-11-09,C,Night,Slitting,Team Delta,1878,1851,27,98.56,1.5,8.5
+2026-11-09,A,Day,Cell Assembly,Team Bravo,1684,1656,28,98.34,4.4,56.1
+2026-11-09,B,Swing,Cell Assembly,Team Charlie,1666,1632,34,97.96,4.24,71.6
+2026-11-09,C,Night,Cell Assembly,Team Delta,1557,1511,46,97.05,4.27,60.5
+2026-11-09,A,Day,Formation,Team Bravo,1914,1900,14,99.27,6.17,14.0
+2026-11-09,B,Swing,Formation,Team Charlie,1794,1778,16,99.11,5.85,7.1
+2026-11-09,C,Night,Formation,Team Delta,1869,1850,19,98.98,6.15,33.7
+2026-11-09,A,Day,Pack,Team Bravo,1777,1766,11,99.38,3.28,36.6
+2026-11-09,B,Swing,Pack,Team Charlie,1489,1483,6,99.6,3.36,20.5
+2026-11-09,C,Night,Pack,Team Delta,1482,1464,18,98.79,3.29,38.2
+2026-11-10,A,Day,Electrode Coating,Team Charlie,2003,1956,47,97.65,1.69,8.1
+2026-11-10,B,Swing,Electrode Coating,Team Delta,2221,2163,58,97.39,2.05,5.0
+2026-11-10,C,Night,Electrode Coating,Team Alpha,2265,2208,57,97.48,1.82,91.7
+2026-11-10,A,Day,Calendering,Team Charlie,2083,2045,38,98.18,1.53,101.7
+2026-11-10,B,Swing,Calendering,Team Delta,2011,1971,40,98.01,1.62,0.7
+2026-11-10,C,Night,Calendering,Team Alpha,2030,1992,38,98.13,1.66,21.4
+2026-11-10,A,Day,Slitting,Team Charlie,2060,2032,28,98.64,1.36,24.7
+2026-11-10,B,Swing,Slitting,Team Delta,2161,2125,36,98.33,1.49,16.0
+2026-11-10,C,Night,Slitting,Team Alpha,2233,2193,40,98.21,1.39,8.5
+2026-11-10,A,Day,Cell Assembly,Team Charlie,1802,1766,36,98.0,4.07,66.7
+2026-11-10,B,Swing,Cell Assembly,Team Delta,1815,1782,33,98.18,4.24,5.0
+2026-11-10,C,Night,Cell Assembly,Team Alpha,1740,1693,47,97.3,4.2,11.4
+2026-11-10,A,Day,Formation,Team Charlie,1888,1873,15,99.21,7.25,3.4
+2026-11-10,B,Swing,Formation,Team Delta,1535,1522,13,99.15,5.62,145.8
+2026-11-10,C,Night,Formation,Team Alpha,1508,1486,22,98.54,5.85,115.8
+2026-11-10,A,Day,Pack,Team Charlie,1474,1467,7,99.53,3.57,0.5
+2026-11-10,B,Swing,Pack,Team Delta,1608,1600,8,99.5,3.51,24.5
+2026-11-10,C,Night,Pack,Team Alpha,1571,1559,12,99.24,3.3,48.0
+2026-11-11,A,Day,Electrode Coating,Team Delta,2348,2293,55,97.66,1.79,21.3
+2026-11-11,B,Swing,Electrode Coating,Team Alpha,2127,2087,40,98.12,1.74,57.7
+2026-11-11,C,Night,Electrode Coating,Team Bravo,2146,2105,41,98.09,1.9,19.6
+2026-11-11,A,Day,Calendering,Team Delta,2077,2038,39,98.12,1.6,5.0
+2026-11-11,B,Swing,Calendering,Team Alpha,2110,2072,38,98.2,1.45,19.2
+2026-11-11,C,Night,Calendering,Team Bravo,2289,2248,41,98.21,1.75,10.4
+2026-11-11,A,Day,Slitting,Team Delta,2259,2225,34,98.49,1.32,10.0
+2026-11-11,B,Swing,Slitting,Team Alpha,1986,1948,38,98.09,1.3,8.2
+2026-11-11,C,Night,Slitting,Team Bravo,1589,1552,37,97.67,1.38,29.9
+2026-11-11,A,Day,Cell Assembly,Team Delta,1788,1749,39,97.82,4.47,23.2
+2026-11-11,B,Swing,Cell Assembly,Team Alpha,1537,1507,30,98.05,4.26,25.8
+2026-11-11,C,Night,Cell Assembly,Team Bravo,1669,1635,34,97.96,4.39,44.3
+2026-11-11,A,Day,Formation,Team Delta,1610,1594,16,99.01,5.58,10.3
+2026-11-11,B,Swing,Formation,Team Alpha,1616,1595,21,98.7,5.83,25.7
+2026-11-11,C,Night,Formation,Team Bravo,1881,1862,19,98.99,5.51,76.8
+2026-11-11,A,Day,Pack,Team Delta,1665,1659,6,99.64,3.35,2.1
+2026-11-11,B,Swing,Pack,Team Alpha,1699,1682,17,99.0,3.72,5.0
+2026-11-11,C,Night,Pack,Team Bravo,1562,1554,8,99.49,3.54,25.3
+2026-11-12,A,Day,Electrode Coating,Team Alpha,2131,2074,57,97.33,1.83,43.7
+2026-11-12,B,Swing,Electrode Coating,Team Bravo,2116,2066,50,97.64,1.78,72.6
+2026-11-12,C,Night,Electrode Coating,Team Charlie,1813,1764,49,97.3,1.86,79.8
+2026-11-12,A,Day,Calendering,Team Alpha,2126,2092,34,98.4,1.69,3.2
+2026-11-12,B,Swing,Calendering,Team Bravo,1985,1939,46,97.68,1.53,19.4
+2026-11-12,C,Night,Calendering,Team Charlie,2126,2081,45,97.88,1.67,10.1
+2026-11-12,A,Day,Slitting,Team Alpha,1939,1907,32,98.35,1.52,3.8
+2026-11-12,B,Swing,Slitting,Team Bravo,2006,1977,29,98.55,1.39,20.5
+2026-11-12,C,Night,Slitting,Team Charlie,2011,1973,38,98.11,1.55,11.6
+2026-11-12,A,Day,Cell Assembly,Team Alpha,1814,1774,40,97.79,4.69,109.1
+2026-11-12,B,Swing,Cell Assembly,Team Bravo,1789,1749,40,97.76,3.77,27.2
+2026-11-12,C,Night,Cell Assembly,Team Charlie,1808,1774,34,98.12,4.01,57.0
+2026-11-12,A,Day,Formation,Team Alpha,1642,1628,14,99.15,5.71,3.6
+2026-11-12,B,Swing,Formation,Team Bravo,1818,1807,11,99.39,6.06,72.8
+2026-11-12,C,Night,Formation,Team Charlie,1698,1684,14,99.18,6.46,28.0
+2026-11-12,A,Day,Pack,Team Alpha,1575,1563,12,99.24,3.6,36.5
+2026-11-12,B,Swing,Pack,Team Bravo,1423,1412,11,99.23,3.73,19.5
+2026-11-12,C,Night,Pack,Team Charlie,1620,1605,15,99.07,3.54,0.8
+2026-11-13,A,Day,Electrode Coating,Team Bravo,2332,2275,57,97.56,1.64,74.3
+2026-11-13,B,Swing,Electrode Coating,Team Charlie,2253,2204,49,97.83,1.68,7.2
+2026-11-13,C,Night,Electrode Coating,Team Delta,2249,2171,78,96.53,1.79,0.6
+2026-11-13,A,Day,Calendering,Team Bravo,2293,2247,46,97.99,1.6,38.3
+2026-11-13,B,Swing,Calendering,Team Charlie,1911,1883,28,98.53,1.62,34.3
+2026-11-13,C,Night,Calendering,Team Delta,2190,2156,34,98.45,1.5,31.1
+2026-11-13,A,Day,Slitting,Team Bravo,1967,1942,25,98.73,1.49,10.4
+2026-11-13,B,Swing,Slitting,Team Charlie,1830,1804,26,98.58,1.4,8.9
+2026-11-13,C,Night,Slitting,Team Delta,2017,1990,27,98.66,1.58,12.9
+2026-11-13,A,Day,Cell Assembly,Team Bravo,1971,1929,42,97.87,4.19,11.8
+2026-11-13,B,Swing,Cell Assembly,Team Charlie,1489,1449,40,97.31,4.08,8.2
+2026-11-13,C,Night,Cell Assembly,Team Delta,1739,1693,46,97.35,3.94,109.8
+2026-11-13,A,Day,Formation,Team Bravo,1624,1609,15,99.08,5.86,75.7
+2026-11-13,B,Swing,Formation,Team Charlie,1697,1678,19,98.88,5.99,8.3
+2026-11-13,C,Night,Formation,Team Delta,1887,1864,23,98.78,6.62,7.6
+2026-11-13,A,Day,Pack,Team Bravo,1380,1370,10,99.28,3.44,0.8
+2026-11-13,B,Swing,Pack,Team Charlie,1564,1561,3,99.81,3.51,18.1
+2026-11-13,C,Night,Pack,Team Delta,1626,1619,7,99.57,3.41,0.1
+2026-11-14,A,Day,Electrode Coating,Team Charlie,1958,1920,38,98.06,1.81,85.9
+2026-11-14,B,Swing,Electrode Coating,Team Delta,1759,1723,36,97.95,1.79,7.3
+2026-11-14,C,Night,Electrode Coating,Team Alpha,1675,1629,46,97.25,1.81,28.0
+2026-11-14,A,Day,Calendering,Team Charlie,1784,1746,38,97.87,1.52,24.3
+2026-11-14,B,Swing,Calendering,Team Delta,1574,1540,34,97.84,1.65,0.9
+2026-11-14,C,Night,Calendering,Team Alpha,1863,1825,38,97.96,1.57,57.3
+2026-11-14,A,Day,Slitting,Team Charlie,1875,1851,24,98.72,1.38,10.1
+2026-11-14,B,Swing,Slitting,Team Delta,1716,1689,27,98.43,1.34,1.9
+2026-11-14,C,Night,Slitting,Team Alpha,1845,1807,38,97.94,1.41,8.4
+2026-11-14,A,Day,Cell Assembly,Team Charlie,1479,1444,35,97.63,4.41,110.1
+2026-11-14,B,Swing,Cell Assembly,Team Delta,1595,1565,30,98.12,4.07,69.1
+2026-11-14,C,Night,Cell Assembly,Team Alpha,1453,1421,32,97.8,4.04,32.4
+2026-11-14,A,Day,Formation,Team Charlie,1485,1473,12,99.19,6.57,19.4
+2026-11-14,B,Swing,Formation,Team Delta,1483,1472,11,99.26,5.91,49.7
+2026-11-14,C,Night,Formation,Team Alpha,1592,1577,15,99.06,5.74,9.8
+2026-11-14,A,Day,Pack,Team Charlie,1396,1387,9,99.36,3.51,11.8
+2026-11-14,B,Swing,Pack,Team Delta,1561,1547,14,99.1,3.39,5.2
+2026-11-14,C,Night,Pack,Team Alpha,1458,1442,16,98.9,3.51,39.1
+2026-11-15,A,Day,Electrode Coating,Team Delta,2123,2073,50,97.64,1.69,17.8
+2026-11-15,B,Swing,Electrode Coating,Team Alpha,1746,1705,41,97.65,1.8,34.1
+2026-11-15,C,Night,Electrode Coating,Team Bravo,1967,1925,42,97.86,1.85,51.3
+2026-11-15,A,Day,Calendering,Team Delta,1811,1780,31,98.29,1.64,6.7
+2026-11-15,B,Swing,Calendering,Team Alpha,1585,1550,35,97.79,1.66,61.0
+2026-11-15,C,Night,Calendering,Team Bravo,1615,1580,35,97.83,1.58,35.5
+2026-11-15,A,Day,Slitting,Team Delta,1732,1707,25,98.56,1.23,5.8
+2026-11-15,B,Swing,Slitting,Team Alpha,1801,1770,31,98.28,1.3,8.6
+2026-11-15,C,Night,Slitting,Team Bravo,1798,1764,34,98.11,1.46,76.0
+2026-11-15,A,Day,Cell Assembly,Team Delta,1305,1284,21,98.39,4.35,1.1
+2026-11-15,B,Swing,Cell Assembly,Team Alpha,1481,1459,22,98.51,4.22,6.1
+2026-11-15,C,Night,Cell Assembly,Team Bravo,1403,1369,34,97.58,4.19,23.8
+2026-11-15,A,Day,Formation,Team Delta,1495,1482,13,99.13,6.03,12.2
+2026-11-15,B,Swing,Formation,Team Alpha,1418,1409,9,99.37,5.74,0.5
+2026-11-15,C,Night,Formation,Team Bravo,1366,1355,11,99.19,6.07,39.2
+2026-11-15,A,Day,Pack,Team Delta,1434,1420,14,99.02,3.27,4.2
+2026-11-15,B,Swing,Pack,Team Alpha,1271,1263,8,99.37,3.47,44.1
+2026-11-15,C,Night,Pack,Team Bravo,1262,1254,8,99.37,3.44,68.8
+2026-11-16,A,Day,Electrode Coating,Team Alpha,1963,1927,36,98.17,1.87,12.1
+2026-11-16,B,Swing,Electrode Coating,Team Bravo,2172,2125,47,97.84,1.71,4.4
+2026-11-16,C,Night,Electrode Coating,Team Charlie,1988,1939,49,97.54,1.78,0.7
+2026-11-16,A,Day,Calendering,Team Alpha,2127,2089,38,98.21,1.56,7.4
+2026-11-16,B,Swing,Calendering,Team Bravo,2197,2153,44,98.0,1.6,43.0
+2026-11-16,C,Night,Calendering,Team Charlie,1954,1910,44,97.75,1.48,21.4
+2026-11-16,A,Day,Slitting,Team Alpha,2256,2221,35,98.45,1.32,2.8
+2026-11-16,B,Swing,Slitting,Team Bravo,2169,2135,34,98.43,1.5,8.3
+2026-11-16,C,Night,Slitting,Team Charlie,2080,2046,34,98.37,1.4,28.9
+2026-11-16,A,Day,Cell Assembly,Team Alpha,2092,2052,40,98.09,4.37,37.4
+2026-11-16,B,Swing,Cell Assembly,Team Bravo,1738,1696,42,97.58,4.38,23.9
+2026-11-16,C,Night,Cell Assembly,Team Charlie,1761,1716,45,97.44,4.25,10.7
+2026-11-16,A,Day,Formation,Team Alpha,1774,1763,11,99.38,6.26,43.0
+2026-11-16,B,Swing,Formation,Team Bravo,1616,1596,20,98.76,6.64,28.7
+2026-11-16,C,Night,Formation,Team Charlie,1677,1662,15,99.11,5.36,44.5
+2026-11-16,A,Day,Pack,Team Alpha,1819,1810,9,99.51,3.25,23.1
+2026-11-16,B,Swing,Pack,Team Bravo,1467,1458,9,99.39,3.53,23.9
+2026-11-16,C,Night,Pack,Team Charlie,1590,1577,13,99.18,3.78,3.9
+2026-11-17,A,Day,Electrode Coating,Team Bravo,1902,1863,39,97.95,1.95,16.6
+2026-11-17,B,Swing,Electrode Coating,Team Charlie,2043,1994,49,97.6,1.99,13.4
+2026-11-17,C,Night,Electrode Coating,Team Delta,2010,1956,54,97.31,1.87,10.8
+2026-11-17,A,Day,Calendering,Team Bravo,2091,2047,44,97.9,1.51,23.8
+2026-11-17,B,Swing,Calendering,Team Charlie,2057,2017,40,98.06,1.72,42.9
+2026-11-17,C,Night,Calendering,Team Delta,2058,2019,39,98.1,1.54,35.4
+2026-11-17,A,Day,Slitting,Team Bravo,2164,2130,34,98.43,1.28,30.2
+2026-11-17,B,Swing,Slitting,Team Charlie,2147,2113,34,98.42,1.34,18.7
+2026-11-17,C,Night,Slitting,Team Delta,1947,1907,40,97.95,1.27,29.3
+2026-11-17,A,Day,Cell Assembly,Team Bravo,1823,1791,32,98.24,4.74,4.9
+2026-11-17,B,Swing,Cell Assembly,Team Charlie,1670,1630,40,97.6,4.44,10.9
+2026-11-17,C,Night,Cell Assembly,Team Delta,2069,2007,62,97.0,4.61,153.9
+2026-11-17,A,Day,Formation,Team Bravo,1487,1471,16,98.92,6.58,29.2
+2026-11-17,B,Swing,Formation,Team Charlie,1576,1562,14,99.11,5.9,18.5
+2026-11-17,C,Night,Formation,Team Delta,1795,1769,26,98.55,5.94,22.0
+2026-11-17,A,Day,Pack,Team Bravo,1606,1594,12,99.25,3.54,8.7
+2026-11-17,B,Swing,Pack,Team Charlie,1878,1861,17,99.09,3.55,32.8
+2026-11-17,C,Night,Pack,Team Delta,1692,1676,16,99.05,3.4,11.6
+2026-11-18,A,Day,Electrode Coating,Team Charlie,2135,2079,56,97.38,1.66,28.4
+2026-11-18,B,Swing,Electrode Coating,Team Delta,2282,2225,57,97.5,1.79,1.6
+2026-11-18,C,Night,Electrode Coating,Team Alpha,2435,2369,66,97.29,1.74,8.7
+2026-11-18,A,Day,Calendering,Team Charlie,2047,2010,37,98.19,1.66,26.6
+2026-11-18,B,Swing,Calendering,Team Delta,1909,1874,35,98.17,1.48,17.5
+2026-11-18,C,Night,Calendering,Team Alpha,2376,2327,49,97.94,1.64,5.6
+2026-11-18,A,Day,Slitting,Team Charlie,2000,1976,24,98.8,1.36,1.9
+2026-11-18,B,Swing,Slitting,Team Delta,1971,1951,20,98.99,1.41,24.7
+2026-11-18,C,Night,Slitting,Team Alpha,2064,2028,36,98.26,1.49,15.6
+2026-11-18,A,Day,Cell Assembly,Team Charlie,1576,1546,30,98.1,4.62,5.0
+2026-11-18,B,Swing,Cell Assembly,Team Delta,2024,1978,46,97.73,4.26,24.1
+2026-11-18,C,Night,Cell Assembly,Team Alpha,2023,1970,53,97.38,3.99,13.1
+2026-11-18,A,Day,Formation,Team Charlie,1715,1702,13,99.24,5.92,157.6
+2026-11-18,B,Swing,Formation,Team Delta,1674,1660,14,99.16,5.9,67.4
+2026-11-18,C,Night,Formation,Team Alpha,1798,1779,19,98.94,5.79,40.5
+2026-11-18,A,Day,Pack,Team Charlie,1296,1287,9,99.31,3.43,5.8
+2026-11-18,B,Swing,Pack,Team Delta,1735,1725,10,99.42,3.4,8.5
+2026-11-18,C,Night,Pack,Team Alpha,1519,1510,9,99.41,3.49,12.1
+2026-11-19,A,Day,Electrode Coating,Team Delta,1926,1886,40,97.92,1.81,5.6
+2026-11-19,B,Swing,Electrode Coating,Team Alpha,1938,1885,53,97.27,1.84,1.6
+2026-11-19,C,Night,Electrode Coating,Team Bravo,2168,2103,65,97.0,1.79,4.0
+2026-11-19,A,Day,Calendering,Team Delta,2243,2199,44,98.04,1.64,4.6
+2026-11-19,B,Swing,Calendering,Team Alpha,1841,1794,47,97.45,1.7,24.9
+2026-11-19,C,Night,Calendering,Team Bravo,2042,2008,34,98.33,1.72,1.2
+2026-11-19,A,Day,Slitting,Team Delta,2052,2025,27,98.68,1.51,4.4
+2026-11-19,B,Swing,Slitting,Team Alpha,2087,2054,33,98.42,1.46,0.3
+2026-11-19,C,Night,Slitting,Team Bravo,2114,2073,41,98.06,1.34,0.1
+2026-11-19,A,Day,Cell Assembly,Team Delta,1881,1848,33,98.25,4.04,59.5
+2026-11-19,B,Swing,Cell Assembly,Team Alpha,1741,1712,29,98.33,3.91,6.6
+2026-11-19,C,Night,Cell Assembly,Team Bravo,1682,1633,49,97.09,4.15,32.4
+2026-11-19,A,Day,Formation,Team Delta,1903,1878,25,98.69,5.93,0.9
+2026-11-19,B,Swing,Formation,Team Alpha,1620,1605,15,99.07,5.81,11.1
+2026-11-19,C,Night,Formation,Team Bravo,1671,1649,22,98.68,5.85,14.3
+2026-11-19,A,Day,Pack,Team Delta,1539,1525,14,99.09,3.55,14.9
+2026-11-19,B,Swing,Pack,Team Alpha,1779,1761,18,98.99,3.53,0.9
+2026-11-19,C,Night,Pack,Team Bravo,1406,1395,11,99.22,3.21,8.6
+2026-11-20,A,Day,Electrode Coating,Team Alpha,2384,2326,58,97.57,1.83,2.3
+2026-11-20,B,Swing,Electrode Coating,Team Bravo,1824,1788,36,98.03,1.78,9.2
+2026-11-20,C,Night,Electrode Coating,Team Charlie,2445,2392,53,97.83,1.66,2.8
+2026-11-20,A,Day,Calendering,Team Alpha,2049,2020,29,98.58,1.66,21.9
+2026-11-20,B,Swing,Calendering,Team Bravo,2203,2164,39,98.23,1.66,14.3
+2026-11-20,C,Night,Calendering,Team Charlie,1887,1848,39,97.93,1.74,3.4
+2026-11-20,A,Day,Slitting,Team Alpha,2361,2320,41,98.26,1.36,5.1
+2026-11-20,B,Swing,Slitting,Team Bravo,2176,2136,40,98.16,1.37,15.8
+2026-11-20,C,Night,Slitting,Team Charlie,1873,1849,24,98.72,1.38,0.4
+2026-11-20,A,Day,Cell Assembly,Team Alpha,1816,1791,25,98.62,4.28,2.0
+2026-11-20,B,Swing,Cell Assembly,Team Bravo,1724,1699,25,98.55,4.22,15.3
+2026-11-20,C,Night,Cell Assembly,Team Charlie,1700,1668,32,98.12,3.94,19.1
+2026-11-20,A,Day,Formation,Team Alpha,1653,1643,10,99.4,5.96,3.2
+2026-11-20,B,Swing,Formation,Team Bravo,1638,1623,15,99.08,6.26,75.2
+2026-11-20,C,Night,Formation,Team Charlie,1658,1644,14,99.16,5.55,93.7
+2026-11-20,A,Day,Pack,Team Alpha,1728,1713,15,99.13,3.28,9.1
+2026-11-20,B,Swing,Pack,Team Bravo,1498,1492,6,99.6,3.55,9.0
+2026-11-20,C,Night,Pack,Team Charlie,1746,1728,18,98.97,3.54,16.6
+2026-11-21,A,Day,Electrode Coating,Team Bravo,1941,1894,47,97.58,1.83,96.3
+2026-11-21,B,Swing,Electrode Coating,Team Charlie,1839,1800,39,97.88,1.7,28.9
+2026-11-21,C,Night,Electrode Coating,Team Delta,2249,2194,55,97.55,1.91,75.2
+2026-11-21,A,Day,Calendering,Team Bravo,1772,1727,45,97.46,1.66,7.6
+2026-11-21,B,Swing,Calendering,Team Charlie,1783,1752,31,98.26,1.69,23.8
+2026-11-21,C,Night,Calendering,Team Delta,1895,1859,36,98.1,1.58,29.8
+2026-11-21,A,Day,Slitting,Team Bravo,1444,1424,20,98.61,1.41,6.0
+2026-11-21,B,Swing,Slitting,Team Charlie,1840,1807,33,98.21,1.39,2.9
+2026-11-21,C,Night,Slitting,Team Delta,1844,1811,33,98.21,1.47,59.3
+2026-11-21,A,Day,Cell Assembly,Team Bravo,1470,1430,40,97.28,4.15,10.6
+2026-11-21,B,Swing,Cell Assembly,Team Charlie,1267,1239,28,97.79,4.4,29.6
+2026-11-21,C,Night,Cell Assembly,Team Delta,1382,1343,39,97.18,4.24,0.7
+2026-11-21,A,Day,Formation,Team Bravo,1533,1522,11,99.28,6.03,11.8
+2026-11-21,B,Swing,Formation,Team Charlie,1587,1574,13,99.18,5.43,3.5
+2026-11-21,C,Night,Formation,Team Delta,1489,1477,12,99.19,5.78,15.8
+2026-11-21,A,Day,Pack,Team Bravo,1343,1336,7,99.48,3.59,3.4
+2026-11-21,B,Swing,Pack,Team Charlie,1143,1127,16,98.6,3.33,29.9
+2026-11-21,C,Night,Pack,Team Delta,1331,1318,13,99.02,3.27,30.5
+2026-11-22,A,Day,Electrode Coating,Team Charlie,1592,1551,41,97.42,1.73,36.6
+2026-11-22,B,Swing,Electrode Coating,Team Delta,2000,1954,46,97.7,1.87,5.3
+2026-11-22,C,Night,Electrode Coating,Team Alpha,1931,1879,52,97.31,1.64,41.1
+2026-11-22,A,Day,Calendering,Team Charlie,1948,1913,35,98.2,1.78,21.1
+2026-11-22,B,Swing,Calendering,Team Delta,1798,1759,39,97.83,1.52,28.6
+2026-11-22,C,Night,Calendering,Team Alpha,1803,1767,36,98.0,1.59,21.6
+2026-11-22,A,Day,Slitting,Team Charlie,1654,1639,15,99.09,1.35,49.4
+2026-11-22,B,Swing,Slitting,Team Delta,1876,1844,32,98.29,1.47,18.4
+2026-11-22,C,Night,Slitting,Team Alpha,1774,1731,43,97.58,1.41,31.3
+2026-11-22,A,Day,Cell Assembly,Team Charlie,1655,1624,31,98.13,4.24,126.9
+2026-11-22,B,Swing,Cell Assembly,Team Delta,1472,1443,29,98.03,4.09,17.9
+2026-11-22,C,Night,Cell Assembly,Team Alpha,1474,1440,34,97.69,3.7,12.3
+2026-11-22,A,Day,Formation,Team Charlie,1748,1733,15,99.14,5.84,9.6
+2026-11-22,B,Swing,Formation,Team Delta,1562,1548,14,99.1,6.04,7.4
+2026-11-22,C,Night,Formation,Team Alpha,1397,1384,13,99.07,5.82,34.8
+2026-11-22,A,Day,Pack,Team Charlie,1312,1299,13,99.01,3.51,9.7
+2026-11-22,B,Swing,Pack,Team Delta,1351,1339,12,99.11,3.48,2.2
+2026-11-22,C,Night,Pack,Team Alpha,1304,1294,10,99.23,3.17,71.8
+2026-11-23,A,Day,Electrode Coating,Team Delta,2039,2002,37,98.19,1.86,17.0
+2026-11-23,B,Swing,Electrode Coating,Team Alpha,2096,2039,57,97.28,1.9,18.7
+2026-11-23,C,Night,Electrode Coating,Team Bravo,2219,2161,58,97.39,1.76,1.1
+2026-11-23,A,Day,Calendering,Team Delta,2082,2049,33,98.41,1.4,12.8
+2026-11-23,B,Swing,Calendering,Team Alpha,2302,2268,34,98.52,1.55,48.1
+2026-11-23,C,Night,Calendering,Team Bravo,2096,2062,34,98.38,1.62,14.9
+2026-11-23,A,Day,Slitting,Team Delta,1889,1862,27,98.57,1.35,8.9
+2026-11-23,B,Swing,Slitting,Team Alpha,2178,2145,33,98.48,1.29,48.2
+2026-11-23,C,Night,Slitting,Team Bravo,1833,1796,37,97.98,1.27,31.9
+2026-11-23,A,Day,Cell Assembly,Team Delta,1946,1901,45,97.69,4.28,20.8
+2026-11-23,B,Swing,Cell Assembly,Team Alpha,1697,1672,25,98.53,4.22,122.8
+2026-11-23,C,Night,Cell Assembly,Team Bravo,1940,1891,49,97.47,4.04,11.6
+2026-11-23,A,Day,Formation,Team Delta,1467,1456,11,99.25,5.99,24.8
+2026-11-23,B,Swing,Formation,Team Alpha,1566,1551,15,99.04,5.85,14.5
+2026-11-23,C,Night,Formation,Team Bravo,1602,1588,14,99.13,6.09,17.9
+2026-11-23,A,Day,Pack,Team Delta,1627,1619,8,99.51,3.72,36.1
+2026-11-23,B,Swing,Pack,Team Alpha,1603,1585,18,98.88,3.51,17.5
+2026-11-23,C,Night,Pack,Team Bravo,1484,1473,11,99.26,3.69,3.3
+2026-11-24,A,Day,Electrode Coating,Team Alpha,2120,2068,52,97.55,1.91,27.2
+2026-11-24,B,Swing,Electrode Coating,Team Bravo,2442,2384,58,97.62,1.91,5.8
+2026-11-24,C,Night,Electrode Coating,Team Charlie,2319,2276,43,98.15,1.78,4.6
+2026-11-24,A,Day,Calendering,Team Alpha,2422,2375,47,98.06,1.69,6.2
+2026-11-24,B,Swing,Calendering,Team Bravo,1966,1923,43,97.81,1.58,36.0
+2026-11-24,C,Night,Calendering,Team Charlie,1821,1772,49,97.31,1.62,11.1
+2026-11-24,A,Day,Slitting,Team Alpha,1718,1692,26,98.49,1.25,2.9
+2026-11-24,B,Swing,Slitting,Team Bravo,1913,1881,32,98.33,1.39,18.4
+2026-11-24,C,Night,Slitting,Team Charlie,2064,2017,47,97.72,1.34,29.2
+2026-11-24,A,Day,Cell Assembly,Team Alpha,1676,1640,36,97.85,4.4,17.3
+2026-11-24,B,Swing,Cell Assembly,Team Bravo,1826,1787,39,97.86,3.76,72.4
+2026-11-24,C,Night,Cell Assembly,Team Charlie,1637,1587,50,96.95,4.3,24.2
+2026-11-24,A,Day,Formation,Team Alpha,1839,1820,19,98.97,6.1,32.3
+2026-11-24,B,Swing,Formation,Team Bravo,1543,1528,15,99.03,6.25,5.8
+2026-11-24,C,Night,Formation,Team Charlie,1769,1759,10,99.43,6.02,31.2
+2026-11-24,A,Day,Pack,Team Alpha,1674,1660,14,99.16,3.45,135.1
+2026-11-24,B,Swing,Pack,Team Bravo,1561,1544,17,98.91,3.67,8.4
+2026-11-24,C,Night,Pack,Team Charlie,1494,1484,10,99.33,3.55,6.6
+2026-11-25,A,Day,Electrode Coating,Team Bravo,2193,2139,54,97.54,1.76,30.9
+2026-11-25,B,Swing,Electrode Coating,Team Charlie,2656,2595,61,97.7,1.72,45.8
+2026-11-25,C,Night,Electrode Coating,Team Delta,2263,2217,46,97.97,1.93,64.4
+2026-11-25,A,Day,Calendering,Team Bravo,2211,2172,39,98.24,1.59,30.6
+2026-11-25,B,Swing,Calendering,Team Charlie,2230,2186,44,98.03,1.51,30.4
+2026-11-25,C,Night,Calendering,Team Delta,2208,2168,40,98.19,1.6,12.4
+2026-11-25,A,Day,Slitting,Team Bravo,2107,2071,36,98.29,1.43,53.8
+2026-11-25,B,Swing,Slitting,Team Charlie,2378,2342,36,98.49,1.31,2.3
+2026-11-25,C,Night,Slitting,Team Delta,1838,1803,35,98.1,1.43,2.0
+2026-11-25,A,Day,Cell Assembly,Team Bravo,2120,2083,37,98.25,4.24,35.5
+2026-11-25,B,Swing,Cell Assembly,Team Charlie,1802,1764,38,97.89,4.0,1.7
+2026-11-25,C,Night,Cell Assembly,Team Delta,1843,1798,45,97.56,4.18,12.9
+2026-11-25,A,Day,Formation,Team Bravo,1652,1635,17,98.97,5.55,43.3
+2026-11-25,B,Swing,Formation,Team Charlie,1605,1588,17,98.94,5.85,16.0
+2026-11-25,C,Night,Formation,Team Delta,1604,1591,13,99.19,5.4,7.0
+2026-11-25,A,Day,Pack,Team Bravo,1612,1602,10,99.38,3.79,5.6
+2026-11-25,B,Swing,Pack,Team Charlie,1485,1478,7,99.53,3.5,0.5
+2026-11-25,C,Night,Pack,Team Delta,1639,1627,12,99.27,3.4,13.9
+2026-11-26,A,Day,Electrode Coating,Team Charlie,1918,1880,38,98.02,1.89,19.7
+2026-11-26,B,Swing,Electrode Coating,Team Delta,2455,2399,56,97.72,1.61,42.7
+2026-11-26,C,Night,Electrode Coating,Team Alpha,1938,1892,46,97.63,1.7,5.0
+2026-11-26,A,Day,Calendering,Team Charlie,2043,2006,37,98.19,1.56,13.8
+2026-11-26,B,Swing,Calendering,Team Delta,2167,2127,40,98.15,1.49,88.3
+2026-11-26,C,Night,Calendering,Team Alpha,2014,1975,39,98.06,1.55,57.4
+2026-11-26,A,Day,Slitting,Team Charlie,2123,2078,45,97.88,1.43,7.6
+2026-11-26,B,Swing,Slitting,Team Delta,1843,1814,29,98.43,1.42,2.4
+2026-11-26,C,Night,Slitting,Team Alpha,1982,1947,35,98.23,1.46,19.6
+2026-11-26,A,Day,Cell Assembly,Team Charlie,1867,1826,41,97.8,4.0,8.1
+2026-11-26,B,Swing,Cell Assembly,Team Delta,1702,1655,47,97.24,4.53,35.2
+2026-11-26,C,Night,Cell Assembly,Team Alpha,1805,1762,43,97.62,4.34,9.1
+2026-11-26,A,Day,Formation,Team Charlie,1660,1652,8,99.52,5.79,14.5
+2026-11-26,B,Swing,Formation,Team Delta,1724,1706,18,98.96,5.68,108.1
+2026-11-26,C,Night,Formation,Team Alpha,1482,1467,15,98.99,6.26,19.1
+2026-11-26,A,Day,Pack,Team Charlie,1738,1726,12,99.31,3.42,27.9
+2026-11-26,B,Swing,Pack,Team Delta,1485,1469,16,98.92,3.44,9.4
+2026-11-26,C,Night,Pack,Team Alpha,1577,1564,13,99.18,3.58,2.4
+2026-11-27,A,Day,Electrode Coating,Team Delta,2059,2012,47,97.72,1.7,11.6
+2026-11-27,B,Swing,Electrode Coating,Team Alpha,2423,2368,55,97.73,1.77,12.4
+2026-11-27,C,Night,Electrode Coating,Team Bravo,2386,2328,58,97.57,1.78,114.0
+2026-11-27,A,Day,Calendering,Team Delta,2392,2350,42,98.24,1.65,11.3
+2026-11-27,B,Swing,Calendering,Team Alpha,2090,2044,46,97.8,1.62,34.7
+2026-11-27,C,Night,Calendering,Team Bravo,2077,2031,46,97.79,1.62,16.6
+2026-11-27,A,Day,Slitting,Team Delta,2001,1973,28,98.6,1.39,6.7
+2026-11-27,B,Swing,Slitting,Team Alpha,1745,1717,28,98.4,1.59,30.2
+2026-11-27,C,Night,Slitting,Team Bravo,1885,1844,41,97.82,1.35,7.7
+2026-11-27,A,Day,Cell Assembly,Team Delta,1711,1680,31,98.19,4.26,54.1
+2026-11-27,B,Swing,Cell Assembly,Team Alpha,1735,1693,42,97.58,4.52,12.7
+2026-11-27,C,Night,Cell Assembly,Team Bravo,1945,1901,44,97.74,4.36,11.8
+2026-11-27,A,Day,Formation,Team Delta,1661,1644,17,98.98,6.16,182.8
+2026-11-27,B,Swing,Formation,Team Alpha,1762,1749,13,99.26,6.66,6.7
+2026-11-27,C,Night,Formation,Team Bravo,1738,1717,21,98.79,5.38,38.9
+2026-11-27,A,Day,Pack,Team Delta,1523,1513,10,99.34,3.29,12.3
+2026-11-27,B,Swing,Pack,Team Alpha,1622,1607,15,99.08,3.76,59.1
+2026-11-27,C,Night,Pack,Team Bravo,1688,1677,11,99.35,3.51,10.4
+2026-11-28,A,Day,Electrode Coating,Team Alpha,1939,1890,49,97.47,1.71,9.6
+2026-11-28,B,Swing,Electrode Coating,Team Bravo,1897,1854,43,97.73,1.8,10.7
+2026-11-28,C,Night,Electrode Coating,Team Charlie,1752,1720,32,98.17,1.79,25.3
+2026-11-28,A,Day,Calendering,Team Alpha,1941,1899,42,97.84,1.43,1.5
+2026-11-28,B,Swing,Calendering,Team Bravo,1804,1770,34,98.12,1.55,0.1
+2026-11-28,C,Night,Calendering,Team Charlie,1803,1769,34,98.11,1.54,11.5
+2026-11-28,A,Day,Slitting,Team Alpha,1723,1691,32,98.14,1.54,4.8
+2026-11-28,B,Swing,Slitting,Team Bravo,1772,1747,25,98.59,1.38,15.7
+2026-11-28,C,Night,Slitting,Team Charlie,1812,1779,33,98.18,1.33,1.8
+2026-11-28,A,Day,Cell Assembly,Team Alpha,1276,1244,32,97.49,4.53,78.8
+2026-11-28,B,Swing,Cell Assembly,Team Bravo,1375,1340,35,97.45,4.26,40.2
+2026-11-28,C,Night,Cell Assembly,Team Charlie,1522,1477,45,97.04,4.04,46.0
+2026-11-28,A,Day,Formation,Team Alpha,1426,1421,5,99.65,6.65,12.3
+2026-11-28,B,Swing,Formation,Team Bravo,1497,1479,18,98.8,6.25,17.6
+2026-11-28,C,Night,Formation,Team Charlie,1367,1358,9,99.34,6.25,42.2
+2026-11-28,A,Day,Pack,Team Alpha,1415,1406,9,99.36,3.46,0.1
+2026-11-28,B,Swing,Pack,Team Bravo,1318,1308,10,99.24,3.56,7.1
+2026-11-28,C,Night,Pack,Team Charlie,1326,1316,10,99.25,3.22,17.6
+2026-11-29,A,Day,Electrode Coating,Team Bravo,1964,1928,36,98.17,1.85,26.5
+2026-11-29,B,Swing,Electrode Coating,Team Charlie,2136,2092,44,97.94,1.83,4.7
+2026-11-29,C,Night,Electrode Coating,Team Delta,1925,1880,45,97.66,1.72,83.7
+2026-11-29,A,Day,Calendering,Team Bravo,1590,1567,23,98.55,1.62,4.7
+2026-11-29,B,Swing,Calendering,Team Charlie,1930,1884,46,97.62,1.6,3.5
+2026-11-29,C,Night,Calendering,Team Delta,1650,1607,43,97.39,1.65,10.2
+2026-11-29,A,Day,Slitting,Team Bravo,1659,1629,30,98.19,1.34,6.9
+2026-11-29,B,Swing,Slitting,Team Charlie,1484,1465,19,98.72,1.52,6.8
+2026-11-29,C,Night,Slitting,Team Delta,1781,1744,37,97.92,1.33,6.5
+2026-11-29,A,Day,Cell Assembly,Team Bravo,1405,1376,29,97.94,4.27,70.5
+2026-11-29,B,Swing,Cell Assembly,Team Charlie,1508,1475,33,97.81,4.04,44.8
+2026-11-29,C,Night,Cell Assembly,Team Delta,1414,1378,36,97.45,4.61,27.4
+2026-11-29,A,Day,Formation,Team Bravo,1489,1472,17,98.86,6.04,16.5
+2026-11-29,B,Swing,Formation,Team Charlie,1473,1451,22,98.51,6.1,21.8
+2026-11-29,C,Night,Formation,Team Delta,1542,1522,20,98.7,6.56,30.7
+2026-11-29,A,Day,Pack,Team Bravo,1222,1213,9,99.26,3.6,1.4
+2026-11-29,B,Swing,Pack,Team Charlie,1259,1249,10,99.21,3.44,4.7
+2026-11-29,C,Night,Pack,Team Delta,1506,1494,12,99.2,3.5,6.0
